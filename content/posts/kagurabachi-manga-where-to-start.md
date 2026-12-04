@@ -25,21 +25,21 @@ The English paperbacks are published by VIZ Media under its Shonen Jump imprint.
 name: Kagurabachi, Vol. 1
 why: The place to start. It sets up the world, the enchanted blades and the revenge story in one tight volume. If you only buy one to test the series, make it this.
 price: List price $11.99
-link: Kagurabachi Vol 1 VIZ paperback
+link: https://link.amazon/B06XyF8og
 [[/product]]
 
 [[product]]
 name: Kagurabachi, Vols. 2 to 4
 why: This is where most readers get hooked. Buying three together usually works out cheaper and saves on shipping.
 price: About $36 for three
-link: Kagurabachi manga volume 2 3 4
+link: https://link.amazon/B0hImR5rG
 [[/product]]
 
 [[product]]
 name: Kagurabachi, Vols. 5 to 9
 why: The newest English volumes. Volume 9 came out in November 2026, so this gets you fully caught up with the books.
 price: List price $11.99 each
-link: Kagurabachi manga volume 9 VIZ
+link: https://link.amazon/B0h9iSbTD
 [[/product]]
 
 ## Paperback or Kindle?
@@ -49,7 +49,7 @@ Paperbacks look great on a shelf and make better gifts. Kindle editions come out
 [[product]]
 name: Kindle Paperwhite
 why: A glare-free e-reader with a long battery life. Black-and-white manga looks crisp on it, and it fits in a jacket pocket.
-link: Kindle Paperwhite
+link: https://link.amazon/B0eF6IMIV
 [[/product]]
 
 ![Manga volumes standing on a shelf between black metal bookends](/images/kagurabachi-manga-where-to-start-3.jpg)
@@ -59,13 +59,13 @@ link: Kindle Paperwhite
 [[product]]
 name: Manga bookends (set of 2)
 why: Heavy metal bookends keep a growing series standing straight. A plain black pair suits the series' ink-and-steel look.
-link: heavy black metal bookends manga
+link: https://link.amazon/B08lNGJoi
 [[/product]]
 
 [[product]]
 name: Katana-style letter opener or desk display
 why: A small nod to the series' enchanted blades that works on any desk. Look for blunt display pieces, not real blades.
-link: katana letter opener desk
+link: https://link.amazon/B04DTBdBB
 [[/product]]
 
 ## How fast should you read it?
