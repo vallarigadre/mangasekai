@@ -17,21 +17,21 @@ Here are 14 ideas sorted by the kind of fan he is.
 name: Large anime desk mat
 why: A full-desk mouse pad with a city or manga-panel print. It upgrades the whole setup and gets used every single day.
 price: Usually $18 to $30
-link: anime desk mat large xxl
+link: https://link.amazon/B0eBDdjv3
 [[/product]]
 
 [[product]]
 name: Monitor light bar
 why: Sits on top of the screen and lights the desk without glare. Every late-night gaming and anime session needs one.
 price: Usually $25 to $45
-link: monitor light bar
+link: https://link.amazon/B0g5UWVmF
 [[/product]]
 
 [[product]]
 name: Headphone stand with RGB
 why: Keeps the desk tidy and adds the glow every gaming room photo has.
 price: Usually $20 to $35
-link: rgb headphone stand
+link: https://link.amazon/B0ceSLlpr
 [[/product]]
 
 ![A Japanese chef knife on a cutting board with ramen ingredients](/images/anime-gifts-for-him-2.jpg)
@@ -42,13 +42,13 @@ link: rgb headphone stand
 name: A complete manga box set
 why: Box sets cost less per volume and look great on a shelf. Pick a series he has watched but not read, so he gets the full story.
 price: Usually $60 to $200
-link: manga box set
+link: https://link.amazon/B017O50wg
 [[/product]]
 
 [[product]]
 name: Kindle Paperwhite
 why: Perfect for reading manga in bed or on the commute without carrying ten volumes.
-link: Kindle Paperwhite
+link: https://link.amazon/B0fEoHmZj
 [[/product]]
 
 ## For his room
@@ -57,14 +57,14 @@ link: Kindle Paperwhite
 name: Anime city LED neon sign
 why: A soft neon glow in Japanese street style. Looks great above a desk or bed.
 price: Usually $25 to $50
-link: japanese neon sign led wall
+link: https://link.amazon/B0edZ5SVK
 [[/product]]
 
 [[product]]
 name: Floating wall shelves for figures
 why: If he collects anything, shelves get it off the desk and on display.
 price: Usually $20 to $40
-link: floating shelves set of 3 black
+link: https://link.amazon/B0gMMOwNv
 [[/product]]
 
 ![A folded hoodie, manga box set and snack box ready to gift](/images/anime-gifts-for-him-3.jpg)
@@ -75,21 +75,21 @@ link: floating shelves set of 3 black
 name: Ramen bowl set with chopsticks
 why: Big ceramic bowls for proper ramen nights. Pair it with a pack of premium instant ramen.
 price: Usually $20 to $40
-link: ceramic ramen bowl set with chopsticks and spoon
+link: https://link.amazon/B0gENHV2w
 [[/product]]
 
 [[product]]
 name: Japanese chef knife
 why: For the guy who cooks. A good Japanese-style knife feels like an upgrade from day one.
 price: Usually $30 to $80
-link: japanese chef knife gyuto
+link: https://link.amazon/B01PBPjI6
 [[/product]]
 
 [[product]]
 name: Japanese snack box
 why: A box of snacks and candy straight out of convenience store scenes. Easy to add to any bigger gift.
 price: Usually $20 to $35
-link: japanese snack box variety
+link: https://link.amazon/B04i6EhGK
 [[/product]]
 
 ## To wear
@@ -98,14 +98,14 @@ link: japanese snack box variety
 name: Japanese streetwear hoodie
 why: Subtle Japanese text or a small back print reads as style, not costume, so he'll actually wear it out.
 price: Usually $25 to $45
-link: japanese streetwear hoodie men
+link: https://link.amazon/B01l6DNcR
 [[/product]]
 
 [[product]]
 name: Minimalist watch with a Japanese-style dial
 why: A clean, everyday watch is a gift that feels grown-up. Look for simple black or steel designs.
 price: Usually $30 to $80
-link: minimalist watch men black
+link: https://link.amazon/B0imBX7Kx
 [[/product]]
 
 ## Budget add-ons under $15
@@ -113,13 +113,13 @@ link: minimalist watch men black
 [[product]]
 name: Anime enamel pins
 why: Small, cheap and fun for a backpack or jacket.
-link: anime enamel pin set
+link: https://link.amazon/B07PfDB3s
 [[/product]]
 
 [[product]]
 name: Anime socks pack
 why: The safe stocking stuffer every fan secretly likes.
-link: anime socks pack men
+link: https://link.amazon/B02P0oiFv
 [[/product]]
 
 ## How to choose
