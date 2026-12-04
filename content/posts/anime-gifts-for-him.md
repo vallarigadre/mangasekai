@@ -3,6 +3,7 @@ title: Anime Gifts for Him: 14 Ideas He'll Actually Use
 description: Anime gift ideas for boyfriends, husbands, brothers and friends, from gaming desk upgrades to manga box sets and ramen gear.
 category: gifts
 date: 2026-12-04
+cover_alt: A gaming desk with a large desk mat, light bar and a glowing neon sign
 ---
 Most anime gifts for guys fall into two traps: a cheap keychain or a giant character print he'll never wear outside. The gifts that land are the ones that fit his day. His desk, his coffee, his gaming setup, his late-night snack.
 
@@ -32,6 +33,8 @@ why: Keeps the desk tidy and adds the glow every gaming room photo has.
 price: Usually $20 to $35
 link: rgb headphone stand
 [[/product]]
+
+![A Japanese chef knife on a cutting board with ramen ingredients](/images/anime-gifts-for-him-2.jpg)
 
 ## For the reader
 
@@ -63,6 +66,8 @@ why: If he collects anything, shelves get it off the desk and on display.
 price: Usually $20 to $40
 link: floating shelves set of 3 black
 [[/product]]
+
+![A folded hoodie, manga box set and snack box ready to gift](/images/anime-gifts-for-him-3.jpg)
 
 ## For his kitchen
 

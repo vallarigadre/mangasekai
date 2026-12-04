@@ -53,6 +53,22 @@ def amazon_link(url_or_query):
     return link
 
 
+def has_img(url):
+    return bool(url) and (STATIC / url.lstrip("/")).exists()
+
+
+def cover_of(p):
+    url = p.get("cover") or f"/images/{p['slug']}.jpg"
+    return url if has_img(url) else ""
+
+
+IMG_LINE = re.compile(r"^!\[([^\]]*)\]\((/images/[^)]+)\)\s*$", re.M)
+
+
+def drop_missing_images(md):
+    return IMG_LINE.sub(lambda m: m.group(0) if has_img(m.group(2)) else "", md)
+
+
 # ---------------- content parsing ----------------
 def parse_post(path):
     raw = path.read_text(encoding="utf-8")
@@ -103,7 +119,9 @@ def md_to_html(text):
         return "\n\n" + key + "\n\n"
 
     text = PRODUCT_RE.sub(sub, text)
+    text = drop_missing_images(text)
     out = markdown.markdown(text, extensions=["extra", "toc", "sane_lists"])
+    out = re.sub(r'<p>(<img [^>]+>)</p>', lambda m: '<figure class="photo">' + m.group(1).replace('<img ', '<img loading="lazy" ') + '</figure>', out)
     for k, v in placeholders.items():
         out = out.replace(f"<p>{k}</p>", v).replace(k, v)
     return out
@@ -115,7 +133,7 @@ def nav():
     return links
 
 
-def page(title, body, description="", path="/", og_type="website"):
+def page(title, body, description="", path="/", og_type="website", image=""):
     full_title = f"{title} | {SITE['name']}" if title != SITE["name"] else f"{SITE['name']}: {SITE['tagline']}"
     desc = description or SITE["tagline"]
     canonical = SITE["url"] + path
@@ -132,6 +150,7 @@ def page(title, body, description="", path="/", og_type="website"):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{esc(canonical)}">
+{f'<meta property="og:image" content="{esc(SITE["url"] + image)}">' if image else ''}
 <meta name="theme-color" content="#14110f">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -181,7 +200,7 @@ b.addEventListener('click',()=>{{const o=n.classList.toggle('open');b.setAttribu
 def post_card(p):
     c = CAT.get(p.get("category", "gifts"))
     return f"""<a class="card" href="/posts/{p['slug']}/">
-  <div class="card-art art-{c[0]}"><span>{c[3]}</span></div>
+  {f'<div class="card-art card-photo"><img src="{cover_of(p)}" alt="" loading="lazy"></div>' if cover_of(p) else f'<div class="card-art art-{c[0]}"><span>{c[3]}</span></div>'}
   <div class="card-body">
     <span class="tag">{esc(c[1])}</span>
     <h3>{esc(p['title'])}</h3>
@@ -202,7 +221,10 @@ def build():
         shutil.rmtree(DIST)
     DIST.mkdir()
     for f in STATIC.iterdir():
-        shutil.copy(f, DIST / f.name)
+        if f.is_dir():
+            shutil.copytree(f, DIST / f.name)
+        else:
+            shutil.copy(f, DIST / f.name)
 
     posts = [parse_post(p) for p in sorted((CONTENT / "posts").glob("*.md"))]
     posts = [p for p in posts if p.get("draft", "no") != "yes"]
@@ -228,12 +250,13 @@ def build():
     </div>
   </header>
   <div class="wrap narrow">
+    {f'<figure class="photo cover-photo"><img src="{cover_of(p)}" alt="{esc(p.get("cover_alt", p["title"]))}"></figure>' if cover_of(p) else ''}
     <p class="disclose">This post has affiliate links. If you buy through them, Mangasekai may earn a small commission at no extra cost to you. <a href="/affiliate-disclosure/">Learn more</a>.</p>
     <div class="prose">{body_html}</div>
   </div>
 </article>
 <div class="wrap">{rel_html}</div>"""
-        write(f"posts/{p['slug']}/index.html", page(p["title"], body, p.get("description", ""), f"/posts/{p['slug']}/", "article"))
+        write(f"posts/{p['slug']}/index.html", page(p["title"], body, p.get("description", ""), f"/posts/{p['slug']}/", "article", cover_of(p)))
 
     # categories
     for slug, name, blurb, glyph in CATEGORIES:

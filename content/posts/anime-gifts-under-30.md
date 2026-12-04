@@ -3,6 +3,7 @@ title: 15 Anime Gifts Under $30 That Fans Will Actually Use
 description: Budget-friendly anime gift ideas for friends, partners and teens, from manga lamps to ramen bowls, all under $30.
 category: gifts
 date: 2026-12-03
+cover_alt: Anime gifts under $30 wrapped in kraft paper with red ribbon
 ---
 Shopping for an anime fan when you are not one yourself can feel like a trap. Buy the wrong character and it is "not my show." Buy something too generic and it ends up in a drawer.
 
@@ -32,6 +33,8 @@ why: Cheaper than a full figure, takes up almost no space and fans love collecti
 price: Usually $10 to $20
 link: anime acrylic stand figure
 [[/product]]
+
+![A glowing manga panel light box on a nightstand](/images/anime-gifts-under-30-2.jpg)
 
 ## For the kitchen
 
@@ -85,6 +88,8 @@ why: A backpack with a clear window to show off pins and badges. Huge with young
 price: Usually $25 to $30
 link: ita bag backpack clear window
 [[/product]]
+
+![A bento box and onigiri mold on a kitchen counter](/images/anime-gifts-under-30-3.jpg)
 
 ## For reading and drawing
 

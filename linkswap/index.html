@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mangasekai Link Swap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f3ea;--card:#fff;--ink:#14110f;--muted:#6f675e;--red:#e0362c;--yellow:#f5c518;--ok:#1f7a45;--warn:#a5620e;
+  --display:"Dela Gothic One",system-ui,sans-serif;--body:"Zen Kaku Gothic New",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 15px/1.5 var(--body)}
+.page{max-width:860px;margin:0 auto;padding:24px 16px 130px;display:grid;gap:20px}
+h1{font:400 clamp(28px,6vw,40px)/1.05 var(--display);margin:0;display:inline-block;background:#fff;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:6px 14px}
+h1 b{color:var(--red);font-weight:400}
+.intro{margin:14px 0 0;color:var(--muted);max-width:62ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:2px solid var(--ink);background:#fff;color:var(--ink);padding:6px 12px;font:700 13px/1.2 var(--body);cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.tab[aria-pressed="true"]{background:var(--ink);color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--warn);flex:none}
+.dot.done{background:var(--ok)}.dot.busy{background:var(--red)}
+.head{display:grid;gap:8px}
+.head h2{font:400 clamp(20px,4vw,28px)/1.2 var(--display);margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;color:var(--muted);font-size:13px}
+.meta a{color:var(--ink);font-weight:700}
+.pill{font:700 12px/1 var(--body);padding:5px 9px;border:2px solid var(--warn);color:var(--warn);background:#fff}
+.pill.done{border-color:var(--ok);color:var(--ok)}.pill.busy{border-color:var(--red);color:var(--red)}
+.progress{height:8px;border:2px solid var(--ink);background:#fff}
+.progress span{display:block;height:100%;background:var(--red);transition:width .3s}
+.note{padding:12px 14px;border:2px solid var(--ink);background:#fff}
+.note.ok{border-color:var(--ok)}.note.err{border-color:var(--red)}
+.confirm{display:grid;gap:10px;padding:14px;border:2px solid var(--ink);background:var(--yellow)}
+.rows{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.row{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:12px}
+.num{font:400 20px/1 var(--display);background:var(--red);color:#fff;border:2px solid var(--ink);width:40px;height:40px;display:grid;place-items:center}
+.prod{display:grid;gap:8px;min-width:0}
+.top{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;align-items:baseline}
+.name{font-weight:700}
+.ctx{color:var(--muted);font-size:13px}
+.open{font-size:13px;font-weight:700;color:var(--red);white-space:nowrap}
+.field{display:flex;gap:8px;align-items:center}
+.field input{flex:1;min-width:0;padding:10px;border:2px solid var(--ink);background:var(--paper);font:500 14px/1.2 var(--body)}
+.field input:focus-visible{outline:3px solid var(--yellow);outline-offset:1px}
+.state{font:700 12px/1 var(--body);width:70px;text-align:right;flex:none}
+.state.ok{color:var(--ok)}.state.bad{color:var(--red)}.state.none{color:var(--muted);font-weight:500}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--ink);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px))}
+.bar-in{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.msg{color:var(--muted);font-size:13px;flex:1 1 220px}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+button.b{padding:10px 16px;font:700 14px/1 var(--body);cursor:pointer;border:2px solid var(--ink);background:#fff;color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+button.b.primary{background:var(--red);color:#fff}
+button.b:disabled{opacity:.45;cursor:default}
+.empty{padding:26px;border:2px dashed var(--ink);text-align:center;color:var(--muted);background:#fff}
+.sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <h1>MANGA<b>SEKAI</b> link swap</h1>
+    <p class="intro">Every Mangasekai post lands here with its Amazon products. Tap "Find on Amazon", pick the product, copy your SiteStripe link and paste it in the box. Then press "Update the site" and the live post switches to your links a few minutes later.</p>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Posts"></nav>
+  <section id="view" aria-live="polite"><div class="empty">Loading your posts…</div></section>
+</main>
+<div class="bar" id="bar" hidden>
+  <div class="bar-in">
+    <span class="msg" id="msg"></span>
+    <div class="btns">
+      <button class="b" id="saveBtn" type="button">Save links</button>
+      <button class="b primary" id="pubBtn" type="button">Update the site</button>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var SWAP_TASK = "trig_01Co3CMGoFdwGsRvWFRM91HT";
+  var CONNECTOR = "Claude Code Remote";
+  var db = null, mcp = null, posts = [], current = null, drafts = {}, confirming = false, busy = false, flash = "";
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var safeUrl = function (u) { return /^https:\/\//i.test(u || "") ? u : ""; };
+  function isAmazon(u) {
+    u = (u || "").trim(); if (!u) return null;
+    return /^https:\/\/(www\.)?(amazon\.com|amzn\.to|a\.co|link\.amazon)\/\S+$/i.test(u) && !/["'()<>\s]/.test(u);
+  }
+  function st(p) { return p.status || "needs_links"; }
+  function label(s) { return { needs_links: "Waiting for links", swap_requested: "Updating", swapping: "Updating", updated: "Your links are live", error: "Needs a look" }[s] || s; }
+  function cls(s) { return s === "updated" ? "done" : (s === "swap_requested" || s === "swapping") ? "busy" : ""; }
+  function linksFor(p) { var d = drafts[p.slug] || {}; return (p.products || []).map(function (x) { return d[x.id] != null ? d[x.id] : (x.new_link || ""); }); }
+  function cur() { return posts.filter(function (x) { return x.slug === current; })[0]; }
+
+  function render() {
+    $("tabs").innerHTML = posts.map(function (p) {
+      return '<button class="tab" type="button" data-slug="' + esc(p.slug) + '" aria-pressed="' + (current === p.slug) + '"><span class="dot ' + cls(st(p)) + '"></span>' + esc(p.short || p.title) + '</button>';
+    }).join("");
+    var p = cur();
+    if (!p) { $("bar").hidden = true; $("view").innerHTML = '<div class="empty">No posts yet. New posts show up here with their products.</div>'; return; }
+    var s = st(p), prods = p.products || [], links = linksFor(p);
+    var filled = links.filter(function (l) { return isAmazon(l) === true; }).length;
+    var locked = s === "swap_requested" || s === "swapping";
+    var live = safeUrl(p.live_url);
+    var h = '<div class="head"><h2>' + esc(p.title) + '</h2><div class="meta"><span class="pill ' + cls(s) + '">' + label(s) + '</span>' +
+      (live ? '<a href="' + esc(live) + '" target="_blank" rel="noopener">Open the live post ↗</a>' : '') +
+      '<span>' + filled + ' of ' + prods.length + ' links added</span></div>' +
+      '<div class="progress" aria-hidden="true"><span style="width:' + (prods.length ? Math.round(filled / prods.length * 100) : 0) + '%"></span></div></div>';
+    if (s === "updated") h += '<div class="note ok" style="margin-top:14px">The live post uses your links' + (p.note ? ': ' + esc(p.note) : '.') + ' You can change any link and press "Update the site" again.</div>';
+    if (locked) h += '<div class="note" style="margin-top:14px">Updating the site now. This takes about 3 to 5 minutes and this page updates by itself.</div>';
+    if (s === "error") h += '<div class="note err" style="margin-top:14px">' + esc(p.note || "The update did not finish.") + ' Check the links and press "Update the site" again.</div>';
+    if (flash) h += '<div class="note" style="margin-top:14px">' + flash + '</div>';
+    if (confirming) {
+      var e = prods.length - filled;
+      h += '<div class="confirm" style="margin-top:14px"><strong>' + e + ' product' + (e === 1 ? '' : 's') + ' still without your SiteStripe link.</strong><span>Those keep the Amazon search link with your tag, which still earns. Update the site anyway?</span><div class="btns"><button class="b primary" type="button" id="yes">Update anyway</button><button class="b" type="button" id="no">Keep editing</button></div></div>';
+    }
+    h += '<ol class="rows" style="margin-top:16px">' + prods.map(function (x, i) {
+      var v = links[i], ok = isAmazon(v), find = safeUrl(x.current);
+      return '<li class="row"><span class="num">' + (i + 1) + '</span><div class="prod"><div class="top"><span><span class="name">' + esc(x.name) + '</span>' +
+        (x.context ? '<br><span class="ctx">' + esc(x.context) + '</span>' : '') + '</span>' +
+        (find ? '<a class="open" href="' + esc(find) + '" target="_blank" rel="noopener">Find on Amazon ↗</a>' : '') + '</div>' +
+        '<div class="field"><label class="sr" for="in-' + esc(x.id) + '">SiteStripe link for ' + esc(x.name) + '</label>' +
+        '<input id="in-' + esc(x.id) + '" data-id="' + esc(x.id) + '" type="url" inputmode="url" placeholder="Paste your SiteStripe link (https://amzn.to/…)" value="' + esc(v) + '"' + (locked ? ' disabled' : '') + '>' +
+        '<span class="state ' + (ok === null ? 'none' : ok ? 'ok' : 'bad') + '">' + (ok === null ? 'Empty' : ok ? 'Added' : 'Check link') + '</span></div></div></li>';
+    }).join("") + '</ol>';
+    $("view").innerHTML = h;
+    $("bar").hidden = locked;
+    var bad = links.filter(function (l) { return isAmazon(l) === false; }).length;
+    $("msg").textContent = bad ? bad + " link" + (bad === 1 ? " doesn't" : "s don't") + " look like an Amazon link." : filled + " of " + prods.length + " links added." + (db ? "" : " Open this page signed in to save.");
+    $("pubBtn").disabled = busy || bad > 0 || !db;
+    $("saveBtn").disabled = busy || bad > 0 || !db;
+    var y = $("yes"), n = $("no");
+    if (y) y.onclick = function () { confirming = false; swap(); };
+    if (n) n.onclick = function () { confirming = false; render(); };
+  }
+
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest(".tab");
+    if (t) { current = t.getAttribute("data-slug"); confirming = false; flash = ""; render(); }
+  });
+  document.addEventListener("input", function (e) {
+    var id = e.target.getAttribute && e.target.getAttribute("data-id");
+    if (!id || !current) return;
+    (drafts[current] = drafts[current] || {})[id] = e.target.value.trim();
+    var ok = isAmazon(e.target.value), s = e.target.parentNode.querySelector(".state");
+    s.className = "state " + (ok === null ? "none" : ok ? "ok" : "bad");
+    s.textContent = ok === null ? "Empty" : ok ? "Added" : "Check link";
+  });
+
+  function save(extra) {
+    var p = cur(), links = linksFor(p);
+    var prods = (p.products || []).map(function (x, i) { var o = Object.assign({}, x); o.new_link = links[i] || ""; return o; });
+    return db.collection("posts").doc(p.slug).update(Object.assign({ products: prods, updated_at: new Date().toISOString() }, extra || {}));
+  }
+  $("saveBtn").onclick = function () {
+    busy = true; render();
+    save().then(function () { busy = false; flash = "Links saved. Press \"Update the site\" when you're ready."; delete drafts[current]; render(); })
+      .catch(function () { busy = false; flash = "Couldn't save just now. Check your connection and try again."; render(); });
+  };
+  $("pubBtn").onclick = function () {
+    var p = cur(), links = linksFor(p);
+    var filled = links.filter(function (l) { return isAmazon(l) === true; }).length;
+    if (filled < (p.products || []).length) { confirming = true; render(); return; }
+    swap();
+  };
+  function swap() {
+    var p = cur(); busy = true; flash = ""; render();
+    save({ status: "swap_requested", requested_at: new Date().toISOString(), note: "" }).then(function () {
+      delete drafts[p.slug];
+      if (!mcp) throw { code: "unavailable" };
+      return mcp.callTool(CONNECTOR, "fire_trigger", { trigger_id: SWAP_TASK, text: "Swap links slug: " + p.slug });
+    }).then(function () { busy = false; render(); })
+      .catch(function (err) {
+        busy = false;
+        flash = "Your links are saved, but this page couldn't start the update" + (err && err.code ? " (" + esc(err.code) + ")" : "") + ". Tell Claude \"swap the Mangasekai links\" and it will do it, or open this page in the Claude app and allow the Claude Code Remote connector when asked.";
+        render();
+      });
+  }
+
+  function start() {
+    if (!window.claude || !window.claude.use) { $("view").innerHTML = '<div class="empty">Open this page in Claude to see your posts.</div>'; return; }
+    window.claude.use("mcp").then(function (m) { mcp = m; }).catch(function () {});
+    var timer = setTimeout(function () { $("view").innerHTML = '<div class="empty">Still loading. Check your connection and reload the page.</div>'; }, 10000);
+    window.claude.use("db").then(function (d) {
+      db = d;
+      if (!db) { clearTimeout(timer); $("view").innerHTML = '<div class="empty">Sign in to Claude to see your posts.</div>'; return; }
+      db.collection("posts").onSnapshot(function (snap) {
+        clearTimeout(timer);
+        posts = snap.docs.map(function (s) { var v = s.data() || {}; v.slug = v.slug || s.id; return v; })
+          .sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")) || String(a.title).localeCompare(String(b.title)); });
+        if (!current || !posts.some(function (x) { return x.slug === current; })) {
+          var open = posts.filter(function (x) { return st(x) !== "updated"; })[0];
+          current = (open || posts[0] || {}).slug || null;
+        }
+        render();
+      }, function () { clearTimeout(timer); $("view").innerHTML = '<div class="empty">Couldn\'t load your posts. Reload the page to try again.</div>'; });
+    });
+  }
+  start();
+})();
+</script>
+</body>
+</html>

@@ -153,3 +153,8 @@ a{color:var(--red-d)}
 .art-manga.tile .tile-blurb{border:2px solid var(--ink)}
 .art-manga.tile{gap:0}
 .art-manga.tile .tile-glyph{margin-bottom:16px}
+.photo{margin:30px 0;border:var(--line);box-shadow:6px 6px 0 var(--ink);background:#fff}
+.photo img{display:block;width:100%;height:auto}
+.cover-photo{margin-top:34px}
+.card-photo{background:var(--ink);padding:0}
+.card-photo img{width:100%;height:100%;object-fit:cover;display:block}

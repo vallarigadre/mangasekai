@@ -3,6 +3,7 @@ title: Kagurabachi Manga: Where to Start and Which Volumes to Buy
 description: A spoiler-free buying guide to the Kagurabachi manga in English, from Volume 1 to the newest release, before the anime arrives.
 category: manga
 date: 2026-12-04
+cover_alt: A stack of black and red manga paperbacks on a dark wooden desk
 ---
 Kagurabachi went from "that meme manga" to one of Shonen Jump's biggest hits in about a year. With an anime announced for spring 2027, now is the easiest time to catch up before everyone else does.
 
@@ -13,6 +14,8 @@ This guide is spoiler-free. It covers where to start, which editions to buy and 
 ## Who is Kagurabachi for?
 
 It is a sword-fighting revenge story by Takeru Hokazono, published weekly in Shonen Jump. If you liked Demon Slayer, Chainsaw Man or Jujutsu Kaisen, it is a very safe pick. The art is cinematic, the fights are short and sharp, and every volume reads fast.
+
+![Hands holding an e-reader with black and white manga pages next to paperbacks](/images/kagurabachi-manga-where-to-start-2.jpg)
 
 ## The volumes to buy
 
@@ -48,6 +51,8 @@ name: Kindle Paperwhite
 why: A glare-free e-reader with a long battery life. Black-and-white manga looks crisp on it, and it fits in a jacket pocket.
 link: Kindle Paperwhite
 [[/product]]
+
+![Manga volumes standing on a shelf between black metal bookends](/images/kagurabachi-manga-where-to-start-3.jpg)
 
 ## Extras for Kagurabachi fans
 

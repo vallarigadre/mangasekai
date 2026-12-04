@@ -3,6 +3,7 @@ title: Anime Gifts for Her: 14 Cute and Useful Ideas She'll Love
 description: Anime gift ideas for girlfriends, wives, sisters and best friends, from cozy room decor to jewelry, bento boxes and manga.
 category: gifts
 date: 2026-12-04
+cover_alt: A cozy bedroom with a glowing cherry blossom lamp and pastel throw blanket
 ---
 The best anime gifts for her mix cute and useful. Think things she'll see every day: on her desk, in her bag, on her bed, in her coffee cup. Big character merch is a gamble. Cozy, pretty and practical almost never is.
 
@@ -32,6 +33,8 @@ why: A squishy food or animal plush, like an onigiri or a cat, adds instant cute
 price: Usually $15 to $30
 link: kawaii plush pillow onigiri
 [[/product]]
+
+![A moon necklace, washi tape, stationery and an iced coffee glass cup](/images/anime-gifts-for-her-2.jpg)
 
 ## To wear
 
@@ -78,6 +81,8 @@ why: Cute pens, washi tape and sticky notes. Perfect for planners, journals and 
 price: Usually $15 to $30
 link: japanese stationery set kawaii
 [[/product]]
+
+![Alcohol markers and a sketchbook with cute doodles](/images/anime-gifts-for-her-3.jpg)
 
 ## For the reader and artist
 

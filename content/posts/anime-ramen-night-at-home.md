@@ -3,6 +3,7 @@ title: How to Host an Anime Ramen Night at Home (and What You Need)
 description: Everything you need for an anime-style ramen night at home, from big ceramic bowls to soft-boiled egg tools, plus a simple setup plan.
 category: kitchen
 date: 2026-12-02
+cover_alt: Two big ramen bowls with soft eggs and chopsticks under warm string lights
 ---
 Every anime has that one ramen scene: steam rising, noodles lifted high, a perfect soft egg cut in half. You can recreate it at home without a fancy kitchen. You just need the right bowls and a couple of small tools.
 
@@ -25,6 +26,8 @@ why: Lightweight, dishwasher-safe chopsticks with a non-slip tip make noodles mu
 price: Usually $10 to $15
 link: reusable dishwasher safe chopsticks set
 [[/product]]
+
+![Small bowls of ramen toppings on a wooden table, seen from above](/images/anime-ramen-night-at-home-2.jpg)
 
 ## The toppings toolkit
 
@@ -59,6 +62,8 @@ why: Restaurant-style instant ramen with thicker noodles. Add an egg, green onio
 price: Usually $20 to $30
 link: premium instant ramen variety pack
 [[/product]]
+
+![Ramen bowls on a coffee table for a cozy anime night](/images/anime-ramen-night-at-home-3.jpg)
 
 ## Set the scene
 
