@@ -17,21 +17,21 @@ Here are 14 ideas sorted by what she loves.
 name: Sakura tree LED lamp
 why: A small cherry blossom tree that glows warm pink. It works as a night light and looks lovely in photos.
 price: Usually $20 to $35
-link: cherry blossom tree lamp led
+link: https://link.amazon/B06oolCr3
 [[/product]]
 
 [[product]]
 name: Plush throw blanket in a soft pastel
 why: Every anime marathon needs a blanket. Look for soft minky or sherpa in pastel pink or lavender.
 price: Usually $20 to $40
-link: soft pastel sherpa throw blanket
+link: https://link.amazon/B05eafOMH
 [[/product]]
 
 [[product]]
 name: Kawaii plush pillow
 why: A squishy food or animal plush, like an onigiri or a cat, adds instant cuteness to a bed or couch.
 price: Usually $15 to $30
-link: kawaii plush pillow onigiri
+link: https://link.amazon/A04y4E39C
 [[/product]]
 
 ![A moon necklace, washi tape, stationery and an iced coffee glass cup](/images/anime-gifts-for-her-2.jpg)
@@ -42,21 +42,21 @@ link: kawaii plush pillow onigiri
 name: Dainty moon or star necklace
 why: Celestial jewelry fits the magical girl vibe without being obvious. Easy to wear every day.
 price: Usually $15 to $40
-link: dainty moon star necklace gold
+link: https://link.amazon/B05V4dzlY
 [[/product]]
 
 [[product]]
 name: Cute anime-style pajama set
 why: Soft pajamas with a small print are a cozy gift she'll wear all winter.
 price: Usually $25 to $40
-link: kawaii pajama set women
+link: https://link.amazon/B04fqnYTd
 [[/product]]
 
 [[product]]
 name: Itabag backpack
 why: A backpack with a clear window to show off her pins and badges. Huge with fans of all ages.
 price: Usually $25 to $45
-link: ita bag backpack clear window
+link: https://link.amazon/B03Orh686
 [[/product]]
 
 ## For her kitchen and desk
@@ -65,21 +65,21 @@ link: ita bag backpack clear window
 name: Bento lunch box set
 why: A pretty, leak-proof bento box makes packed lunches feel like a slice-of-life anime scene.
 price: Usually $15 to $30
-link: bento lunch box leakproof cute
+link: https://link.amazon/B04iC5GoU
 [[/product]]
 
 [[product]]
 name: Glass cup with bamboo lid and straw
 why: The aesthetic iced coffee cup all over social media. Pair it with a pack of boba straws.
 price: Usually $12 to $25
-link: glass cup bamboo lid straw
+link: https://link.amazon/A02XSQexk
 [[/product]]
 
 [[product]]
 name: Japanese stationery set
 why: Cute pens, washi tape and sticky notes. Perfect for planners, journals and students.
 price: Usually $15 to $30
-link: japanese stationery set kawaii
+link: https://link.amazon/B04m6dWxb
 [[/product]]
 
 ![Alcohol markers and a sketchbook with cute doodles](/images/anime-gifts-for-her-3.jpg)
@@ -90,21 +90,21 @@ link: japanese stationery set kawaii
 name: A shojo manga box set
 why: A complete romance or slice-of-life series is a gift that lasts weeks. Pick one she has watched but not read.
 price: Usually $50 to $150
-link: shojo manga box set
+link: https://link.amazon/B05Jhzkg5
 [[/product]]
 
 [[product]]
 name: Alcohol marker set for drawing
 why: For the fan who sketches her favorite characters. A beginner set with a blending pen is plenty.
 price: Usually $20 to $40
-link: alcohol markers set beginner
+link: https://link.amazon/B04DUkCvI
 [[/product]]
 
 [[product]]
 name: How to draw manga book
 why: Pairs perfectly with the markers for a ready-made art gift.
 price: Usually $12 to $20
-link: how to draw manga beginners book
+link: https://link.amazon/B0e84ICw5
 [[/product]]
 
 ## Little extras
@@ -112,13 +112,13 @@ link: how to draw manga beginners book
 [[product]]
 name: Japanese snack box
 why: Candy, mochi and snacks to share during a watch party.
-link: japanese snack box variety
+link: https://link.amazon/B04MD0gRB
 [[/product]]
 
 [[product]]
 name: Hair claw clips in pastel colors
 why: A cheap, cute add-on she'll use every day.
-link: claw clips pastel set
+link: https://link.amazon/B03G81KIQ
 [[/product]]
 
 ## How to choose
