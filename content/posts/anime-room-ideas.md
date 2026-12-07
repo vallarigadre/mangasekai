@@ -18,25 +18,25 @@ This is the classic anime bedroom scene: a low bed, a soft glow and a stack of m
 [[product]]
 name: Sunset projection lamp
 why: Throws a warm orange glow across the wall, exactly like an evening scene in a slice-of-life anime. It is the single biggest mood change for the money.
-link: sunset projection lamp
+link: https://link.amazon/B04wgZCq5
 [[/product]]
 
 [[product]]
 name: Warm white fairy string lights
 why: Drape them along the headboard or around a window. Pick warm white, not cool white, for that cozy evening look.
-link: warm white fairy string lights plug in
+link: https://link.amazon/B02t7FKwN
 [[/product]]
 
 [[product]]
 name: Floor cushion or zabuton
 why: A low cushion beside the bed turns the floor into a reading spot. It also gives the room that relaxed Japanese apartment feel.
-link: japanese floor cushion zabuton
+link: https://link.amazon/B0bBfSKOk
 [[/product]]
 
 [[product]]
 name: Chunky knit throw blanket
 why: The finishing touch for the bed. A chunky knit in cream or soft gray looks great in photos and is perfect for long marathons.
-link: chunky knit throw blanket
+link: https://link.amazon/B0ek174Jl
 [[/product]]
 
 ![A low bed with a chunky knit blanket, a floor cushion and a stack of manga lit by a sunset lamp](/images/anime-room-ideas-2.jpg)
@@ -48,25 +48,25 @@ If you read more than you watch, let the books be the decor. Spines in a neat ro
 [[product]]
 name: Narrow bookshelf for manga
 why: Manga volumes are small, so a narrow shelf with closer shelves fits more and looks tidier than a deep bookcase.
-link: narrow bookshelf for paperbacks
+link: https://link.amazon/B07X9slrs
 [[/product]]
 
 [[product]]
 name: Floating wall shelves
 why: Great for small rooms. Use them to show volume covers face out, or to hold your current reading pile.
-link: floating wall shelves set of 3
+link: https://link.amazon/B0eO6wZee
 [[/product]]
 
 [[product]]
 name: Battery LED shelf lights
 why: Small stick-on lights under each shelf make a manga wall glow at night, with no wiring needed.
-link: battery led under shelf lights remote
+link: https://link.amazon/B07SysBCB
 [[/product]]
 
 [[product]]
 name: Decorative bookends
 why: Keeps short runs standing straight while your collection grows. Pick a simple metal pair or a cute cat design.
-link: decorative bookends
+link: https://link.amazon/B0bvI7KHt
 [[/product]]
 
 ## 3. The Tokyo neon desk corner
@@ -76,19 +76,19 @@ For gaming and late-night study, take your cue from neon city streets. Keep the 
 [[product]]
 name: Custom style neon sign
 why: A glowing sign with a Japanese word or a simple shape (a moon, a ramen bowl, a cat) is the centerpiece of this setup.
-link: japanese neon sign led wall
+link: https://link.amazon/B05mEzJUZ
 [[/product]]
 
 [[product]]
 name: RGB LED light strip with app control
 why: Run it behind the desk or monitor for a soft colored backlight. Set it to pink and blue for the classic city night look.
-link: rgb led strip lights app control
+link: https://link.amazon/B0a5iYTOt
 [[/product]]
 
 [[product]]
 name: Large desk mat
 why: A big desk mat with a city or wave design ties the whole desk together and protects the surface.
-link: large desk mat japanese aesthetic
+link: https://link.amazon/B06Gf6Gvg
 [[/product]]
 
 ![A desk corner lit by pink and blue neon, with a large desk mat, a monitor and a small figure shelf](/images/anime-room-ideas-3.jpg)
@@ -100,19 +100,19 @@ This one is for fans who love the calm side of anime: quiet rooms, paper lantern
 [[product]]
 name: Japanese noren door curtain
 why: A fabric doorway curtain instantly makes a room feel like a Japanese home. Choose a plain color or a simple wave print.
-link: japanese noren door curtain
+link: https://link.amazon/B07dj3G9p
 [[/product]]
 
 [[product]]
 name: Paper lantern floor lamp
 why: Soft, diffused light that looks like a quiet evening in an anime house. It suits a corner by the bed.
-link: rice paper floor lamp
+link: https://link.amazon/B047b7mpN
 [[/product]]
 
 [[product]]
 name: Low platform bed frame
 why: A low bed is the base of the Japanese bedroom look. It also makes a small room feel bigger.
-link: low platform bed frame wood
+link: https://link.amazon/B06L5xRwC
 [[/product]]
 
 ## 5. The display shelf for figures and art
@@ -122,19 +122,19 @@ Once you have a few figures or acrylic stands, give them a proper home. A displa
 [[product]]
 name: Glass display cabinet
 why: Keeps dust off your figures and makes them the focal point of the room. A cabinet with a built-in light is even better.
-link: glass display cabinet with light for figures
+link: https://link.amazon/B00ccxxEa
 [[/product]]
 
 [[product]]
 name: Acrylic display risers
 why: Stepped risers let you show small figures in rows so none of them hide behind each other.
-link: acrylic display risers for figures
+link: https://link.amazon/B0fq3Gt8A
 [[/product]]
 
 [[product]]
 name: Poster frames
 why: Framed posters look far more grown-up than taped ones and protect your art. Matte black frames suit almost any print.
-link: black poster frames set
+link: https://link.amazon/B09j9I1Cz
 [[/product]]
 
 ## How to put it together
