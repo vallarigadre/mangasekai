@@ -152,6 +152,7 @@ def page(title, body, description="", path="/", og_type="website", image=""):
 <meta property="og:url" content="{esc(canonical)}">
 {f'<meta property="og:image" content="{esc(SITE["url"] + image)}">' if image else ''}
 <meta name="theme-color" content="#14110f">
+<meta name="p:domain_verify" content="7823fb114eaf88e8566142376d200f6a"/>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
