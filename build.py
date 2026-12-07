@@ -21,7 +21,17 @@ SITE = {
     "amazon_tag": "creativedi03c-20",          # put your Amazon.com Associates tag here, e.g. "mangasekai-20"
     "contact_email": "",         # put the blog's email here
     "youtube": "https://www.youtube.com/@mangasekaifan",
+    "ga_id": "G-H0C0JFRWM4",     # Google Analytics 4 measurement ID (property "Mangasekai")
 }
+
+
+def ga_tag():
+    if not SITE.get("ga_id"):
+        return ""
+    gid = SITE["ga_id"]
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
+            "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+            f"gtag('js',new Date());gtag('config','{gid}');</script>")
 
 CATEGORIES = [
     ("manga", "Manga to Buy", "Where to start a series and which volumes and box sets to get.", "漫"),
@@ -141,6 +151,7 @@ def page(title, body, description="", path="/", og_type="website", image=""):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+{ga_tag()}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
