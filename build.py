@@ -17,7 +17,7 @@ import markdown
 SITE = {
     "name": "Mangasekai",
     "tagline": "Manga, merch and gifts for anime fans",
-    "url": "https://mangasekai.pages.dev",
+    "url": "https://mangasekai.blog",
     "amazon_tag": "creativedi03c-20",          # put your Amazon.com Associates tag here, e.g. "mangasekai-20"
     "contact_email": "",         # put the blog's email here
     "youtube": "https://www.youtube.com/@mangasekaifan",
