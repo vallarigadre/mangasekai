@@ -18,13 +18,13 @@ Digital gifts are the only true "can't be late" option. They are delivered by em
 [[product]]
 name: Amazon eGift card
 why: Delivered by email, and you can schedule it for Christmas morning. Pair it with a note naming the manga or figure you think they should get.
-link: amazon egift card
+link: https://link.amazon/B006EJq1s
 [[/product]]
 
 [[product]]
 name: Nintendo eShop digital gift card
 why: Perfect for the fan who plays anime-style games on a Switch. Look for the "digital code" version so it arrives as a code, not a plastic card in the mail.
-link: nintendo eshop gift card digital code
+link: https://link.amazon/B0978i2eh
 [[/product]]
 
 Tip: print the code inside a homemade card with a little manga panel doodle. A digital gift still feels like something to unwrap.
@@ -36,25 +36,25 @@ Small items tend to be stocked by many sellers, which gives you more chances to 
 [[product]]
 name: Daruma doll set
 why: The round red wish doll from Japan. You paint one eye when you set a goal and the other when you reach it, which makes it a lovely New Year gift too.
-link: daruma doll
+link: https://link.amazon/B00XjW4x4
 [[/product]]
 
 [[product]]
 name: Maneki neko lucky cat
 why: The waving cat from countless anime shop counters. A small one fits on any desk or shelf and brings a little good luck energy.
-link: maneki neko lucky cat
+link: https://link.amazon/B0fE9AGyf
 [[/product]]
 
 [[product]]
 name: Waterproof anime-style sticker pack
 why: A big pack of vinyl stickers for laptops, water bottles and phone cases. Light, cheap to ship and loved by fans of every age.
-link: anime sticker pack waterproof
+link: https://link.amazon/B0a141NI6
 [[/product]]
 
 [[product]]
 name: Japanese tabi split-toe socks
 why: A fun twist on the classic socks gift. Split-toe tabi socks feel very Japanese and work great with sandals or slides at home.
-link: tabi split toe socks
+link: https://link.amazon/B01oL440I
 [[/product]]
 
 ![A small red daruma doll, a white lucky cat and a stack of colorful sticker sheets on a wooden desk](/images/last-minute-anime-gifts-2.jpg)
@@ -66,25 +66,25 @@ This is the gift for the fan whose perfect evening is a blanket, a warm drink an
 [[product]]
 name: Galaxy star projector
 why: Fills the ceiling with soft stars and swirling color, like a night sky scene from an anime movie. A different glow from the sunset lamps everyone already has.
-link: galaxy star projector
+link: https://link.amazon/B00DyAete
 [[/product]]
 
 [[product]]
 name: Japanese onsen bath salts set
 why: Hot spring bath powders inspired by Japan's famous onsen towns. A relaxing gift that fans of cozy hot spring episodes will get right away.
-link: japanese onsen bath salts
+link: https://link.amazon/B0iLhFGXS
 [[/product]]
 
 [[product]]
 name: Bamboo matcha whisk set
 why: A whisk, scoop and bowl for making real frothy matcha at home. Add a small tin of matcha and it becomes a full gift.
-link: matcha whisk set bamboo
+link: https://link.amazon/B054v9KMj
 [[/product]]
 
 [[product]]
 name: Japanese ceramic tea cup set
 why: Small handleless cups with a simple glaze. They look calm and pretty on a shelf and turn tea time into a little ritual.
-link: japanese ceramic tea cup set
+link: https://link.amazon/B04s9FJxs
 [[/product]]
 
 ## For the reader, artist or future Japan traveler
@@ -94,19 +94,19 @@ Books and paper goods are some of the most reliable things to order late, since 
 [[product]]
 name: Beginner Japanese textbook
 why: For the fan who keeps saying they will learn Japanese "one day." A beginner textbook with audio practice makes that day this January.
-link: beginner japanese textbook
+link: https://link.amazon/B03A4khKS
 [[/product]]
 
 [[product]]
 name: Blank comic book with manga panels
 why: Pre-drawn panel layouts so they can sketch their own manga. Great for teens and adults who doodle in every notebook.
-link: blank comic book panels
+link: https://link.amazon/B0bag1ivF
 [[/product]]
 
 [[product]]
 name: 2027 anime art wall calendar
 why: A useful gift with perfect timing. Look for one with original art styles they like, and it will hang on their wall all year.
-link: 2027 anime wall calendar
+link: https://link.amazon/B02mqbVot
 [[/product]]
 
 ![A gift wrapped in a blue and white patterned furoshiki cloth next to a beginner Japanese textbook and a cup of matcha](/images/last-minute-anime-gifts-3.jpg)
@@ -118,13 +118,13 @@ No wrapping paper left? Furoshiki is the traditional Japanese way to wrap gifts 
 [[product]]
 name: Furoshiki wrapping cloth
 why: Wrap a box, a bottle or a book with a few simple knots. Search for a pattern like waves, cranes or cherry blossoms.
-link: furoshiki wrapping cloth
+link: https://link.amazon/B0fxsRR51
 [[/product]]
 
 [[product]]
 name: Japanese pattern gift bags
 why: The fastest option of all. Drop the gift in, add tissue paper and you are done.
-link: japanese pattern gift bags
+link: https://link.amazon/B0gJgwgDH
 [[/product]]
 
 ## How to make sure it arrives in time
