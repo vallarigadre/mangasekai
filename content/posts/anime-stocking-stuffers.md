@@ -18,19 +18,19 @@ Collecting is half the fun of being an anime fan. These are small enough to fit 
 [[product]]
 name: Blind box mini figure
 why: The surprise is the gift. Fans love not knowing which mini they will get, and a single box fits perfectly in a stocking.
-link: anime blind box mini figure
+link: https://link.amazon/B07sEgmQQ
 [[/product]]
 
 [[product]]
 name: Acrylic anime keychain
 why: Flat, light and easy to clip on a bag or keys. Search for their favorite series by name and you will usually find a few designs.
-link: anime acrylic keychain
+link: https://link.amazon/B07l2jtpk
 [[/product]]
 
 [[product]]
 name: Japanese omamori good luck charm
 why: The little cloth charm bags sold at Japanese shrines and seen in so many school anime. Choose one for study, health or good luck.
-link: japanese omamori charm
+link: https://link.amazon/B07lC4Egc
 [[/product]]
 
 ![A small blind box mini figure, an acrylic keychain and a red omamori charm on a white knit blanket with fairy lights](/images/anime-stocking-stuffers-2.jpg)
@@ -42,19 +42,19 @@ Every anime has a scene where someone shares a snack. Candy is the classic stock
 [[product]]
 name: Pocky biscuit sticks variety pack
 why: The chocolate-dipped sticks fans have seen on screen for years. A variety pack lets them try a few flavors.
-link: pocky variety pack
+link: https://link.amazon/B06xu9koz
 [[/product]]
 
 [[product]]
 name: Japanese chewy fruit candy
 why: Soft, fruity chews in bright wrappers. Easy to share, and the colorful packs look great peeking out of a stocking.
-link: japanese chewy fruit candy
+link: https://link.amazon/B01mSTKmx
 [[/product]]
 
 [[product]]
 name: Furikake rice seasoning
 why: The sprinkle that makes plain rice taste like a bento lunch. A clever pick for the fan who already cooks ramen or packs a bento.
-link: furikake rice seasoning
+link: https://link.amazon/B0dhTkdRj
 [[/product]]
 
 ## For the artist and planner
@@ -64,25 +64,25 @@ Stationery is huge in Japan, and anime fans who draw, journal or study will use 
 [[product]]
 name: Japanese gel pen set
 why: Smooth, quick-drying pens in lots of colors. Perfect for notes, planners and coloring in manga doodles.
-link: japanese gel pens set
+link: https://link.amazon/B0jebAziS
 [[/product]]
 
 [[product]]
 name: Washi tape set
 why: Thin paper tape with cute patterns for journals, gift wrap and desk labels. It tears by hand and peels off cleanly.
-link: washi tape set kawaii
+link: https://link.amazon/B0fEEQp0a
 [[/product]]
 
 [[product]]
 name: Japanese brush pen
 why: A pen with a flexible brush tip for bold manga-style lines and lettering. Great for the fan who wants to try inking.
-link: japanese brush pen
+link: https://link.amazon/B03ci8MKh
 [[/product]]
 
 [[product]]
 name: Kawaii sticky notes set
 why: Cute shaped sticky notes make homework and to-do lists a little more fun. Light, cheap and always used up.
-link: kawaii sticky notes set
+link: https://link.amazon/B05krHk6d
 [[/product]]
 
 ## Little toys and pocket fun
@@ -92,25 +92,25 @@ These are the stocking stuffers that get played with before breakfast is even ov
 [[product]]
 name: Wooden kendama
 why: The classic Japanese cup and ball toy. Easy to learn, hard to master, and very satisfying when the ball lands on the spike.
-link: wooden kendama
+link: https://link.amazon/B0ji273f7
 [[/product]]
 
 [[product]]
 name: Origami paper pack
 why: Bright square sheets for folding cranes, frogs and stars. Add a printed guide and it becomes a cozy winter break project.
-link: origami paper pack
+link: https://link.amazon/B0ewoQBBV
 [[/product]]
 
 [[product]]
 name: Mochi squishy toys
 why: Soft, slow-rising squishies shaped like tiny animals and sweets. A calming desk toy for teens and adults alike.
-link: mochi squishy toys
+link: https://link.amazon/B0dOnbjww
 [[/product]]
 
 [[product]]
 name: Kawaii phone charm strap
 why: A dangling charm for the phone case, a trend that came straight from Japan. Pick one with beads, stars or a tiny character.
-link: kawaii phone charm strap
+link: https://link.amazon/A0fmCLxVs
 [[/product]]
 
 ![Washi tape rolls, a brush pen, origami cranes and a wooden kendama spread out on a light wooden desk](/images/anime-stocking-stuffers-3.jpg)
@@ -120,7 +120,7 @@ link: kawaii phone charm strap
 [[product]]
 name: Ceramic chopstick rests set
 why: Tiny rests shaped like fish, cats or flowers. It is a small upgrade for anyone who eats ramen at home, and it fits neatly in a stocking.
-link: ceramic chopstick rest set
+link: https://link.amazon/B03vVke05
 [[/product]]
 
 ## How to fill an anime stocking in 4 steps
