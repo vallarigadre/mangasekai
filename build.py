@@ -205,6 +205,7 @@ def page(title, body, description="", path="/", og_type="website", image=""):
 const b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');
 b.addEventListener('click',()=>{{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}});
 </script>
+<script defer src="https://blog.thebookishgirl.in/t.js" data-site="ms" data-endpoint="https://blog.thebookishgirl.in/api/t"></script>
 </body>
 </html>"""
 
