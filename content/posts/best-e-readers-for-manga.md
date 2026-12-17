@@ -27,25 +27,25 @@ Most manga is black ink on white paper, which is exactly what E Ink does best. T
 [[product]]
 name: Kindle Paperwhite (7-inch)
 why: The best fit for most manga readers. The 300 ppi screen keeps small lettering sharp, the warm light is kind at bedtime, and it is waterproof for bath reading.
-link: Kindle Paperwhite 7 inch 2026
+link: https://link.amazon/B02qBboVr
 [[/product]]
 
 [[product]]
 name: Kindle (6-inch)
 why: The small, light one for trains and backpacks. It has the same 300 ppi sharpness, but the page is smaller and there is no warm light or waterproofing.
-link: Amazon Kindle 6 inch 2026
+link: https://link.amazon/B0bzdXBGx
 [[/product]]
 
 [[product]]
 name: Kobo Clara BW (6-inch)
 why: A compact choice for anyone who would rather not use the Kindle store. It opens CBZ comic files without any converting.
-link: Kobo Clara BW ereader
+link: https://link.amazon/B0dkHxpNL
 [[/product]]
 
 [[product]]
 name: Kindle Scribe (11-inch)
 why: A big E Ink page that gives detailed art room to breathe, and you can write on it too. It is heavy for one hand, so think desk or lap, not subway. Pick the version with a front light for night reading.
-link: Kindle Scribe 11 inch front light
+link: https://link.amazon/B0fgotLd6
 [[/product]]
 
 ![A slim e-reader showing black and white manga panels resting on a chunky knit blanket, with a cup of cocoa and warm string lights nearby](/images/best-e-readers-for-manga-2.jpg)
@@ -59,19 +59,19 @@ If your shelf is nearly all black and white, save the money. If you also read we
 [[product]]
 name: Kindle Colorsoft (7-inch)
 why: The easy color pick if your library already lives in the Kindle store. It is waterproof and has an adjustable warm light.
-link: Kindle Colorsoft 7 inch 2026
+link: https://link.amazon/B0cPlKtFn
 [[/product]]
 
 [[product]]
 name: Kobo Libra Colour (7-inch)
 why: Real page-turn buttons make this a joy for manga, because you turn pages constantly. It is waterproof and opens CBZ files too.
-link: Kobo Libra Colour ereader
+link: https://link.amazon/B00jtHyMS
 [[/product]]
 
 [[product]]
 name: BOOX Go Color 7 (7-inch)
 why: The tinkerer's pick. It runs Android apps from Google Play and has a microSD slot for a huge library. It is not waterproof, so keep it away from the bath.
-link: BOOX Go Color 7 Gen II
+link: https://link.amazon/B0idmlFME
 [[/product]]
 
 ## Best tablets for Shonen Jump, webtoons and color
@@ -81,25 +81,25 @@ A tablet gives you every reading app, full color and smooth zoom. The trade is a
 [[product]]
 name: Apple iPad (11-inch, A16)
 why: The simple answer for most people. It runs the Shonen Jump, VIZ Manga and Kindle apps, and you do not need a pricier iPad just to read.
-link: Apple iPad 11 inch A16
+link: https://link.amazon/B02dJN4mL
 [[/product]]
 
 [[product]]
 name: Apple iPad mini
 why: The one-handed tablet. It is close to the size of a manga volume, so it feels natural for single pages on the couch or a plane. A new version arrived in November 2026, so check which one you are buying.
-link: Apple iPad mini 2026
+link: https://link.amazon/B0ctTzPIJ
 [[/product]]
 
 [[product]]
 name: Amazon Alexa Tablet 11
 why: Part of the line Amazon launched in October 2026 as it phases out Fire tablets. It has an 11-inch 2.5K screen and full Google Play access, which older Fire tablets lack.
-link: Amazon Alexa Tablet 11
+link: https://link.amazon/B0btaiCe1
 [[/product]]
 
 [[product]]
 name: Samsung Galaxy Tab A11+ (11-inch)
 why: Samsung's entry-level 11-inch tablet. A sensible first manga tablet for a teen or student who needs apps and color, not drawing tools.
-link: Samsung Galaxy Tab A11+ 11 inch
+link: https://link.amazon/B0bMBYn4c
 [[/product]]
 
 ![A large tablet on a wooden stand showing a two-page black and white comic spread on a tidy desk, next to a small e-reader and a page-turner remote](/images/best-e-readers-for-manga-3.jpg)
@@ -111,13 +111,13 @@ Those huge double-page battle scenes lose their punch when they shrink to a 7-in
 [[product]]
 name: Apple iPad Air (13-inch)
 why: Plenty of room for side-by-side pages, plus a good canvas if you also draw. It is the splurge for art lovers.
-link: Apple iPad Air 13 inch M4
+link: https://link.amazon/B0fc0GSv8
 [[/product]]
 
 [[product]]
 name: Samsung Galaxy Tab S10 FE+ (13.1-inch)
 why: The Android route to a big page. An S Pen comes with it, so you can read a chapter and sketch right after.
-link: Samsung Galaxy Tab S10 FE+ 13.1
+link: https://link.amazon/B0e67aiPW
 [[/product]]
 
 ## Small add-ons that make it better
@@ -127,25 +127,25 @@ You do not need much. These four solve the real annoyances: tired hands, glare a
 [[product]]
 name: Gooseneck tablet holder
 why: Clamps to a bed frame or desk and holds the screen for you. Check that the clamp suits your device size, especially for a 13-inch tablet.
-link: gooseneck tablet holder for bed
+link: https://link.amazon/B046KepqY
 [[/product]]
 
 [[product]]
 name: Bluetooth page turner for Kindle
 why: Turn pages from under the blanket. Amazon's own Kindle Click remote works with Kindles from 2024 or later, so check your model first.
-link: Kindle Click page turner remote
+link: https://link.amazon/B00AvXgod
 [[/product]]
 
 [[product]]
 name: Matte tablet screen protector
 why: Cuts reflections and gives glass a more paper-like feel. Match it to your exact tablet model. E-readers do not need one for glare.
-link: matte paper feel tablet screen protector
+link: https://link.amazon/B01ajIY4T
 [[/product]]
 
 [[product]]
 name: Padded e-reader sleeve
 why: Soft protection for a bag full of keys and chargers. Choose a 6-inch or 7-inch size, and pick a print that suits your style.
-link: padded ereader sleeve 7 inch
+link: https://link.amazon/B056OhBEh
 [[/product]]
 
 ## How to choose in 5 steps
