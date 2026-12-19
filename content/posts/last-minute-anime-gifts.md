@@ -127,6 +127,32 @@ why: The fastest option of all. Drop the gift in, add tissue paper and you are d
 link: https://link.amazon/B0gJgwgDH
 [[/product]]
 
+## The instant gift for a manga reader
+
+If they read on a Kindle, digital manga is the fastest gift there is. Give an Amazon eGift card in minutes, with a note naming the series and volume to start. They download it the moment they open your message.
+
+[[product]]
+name: Kindle edition of a manga volume 1
+why: Many popular series have Kindle editions, and volume 1 is the perfect sample. Spy x Family, Jujutsu Kaisen and Kagurabachi are all great places to start. Kindle editions download in seconds, so pair this pick with an eGift card and it works even on Christmas morning.
+link: manga volume 1 Kindle edition Spy x Family Jujutsu Kaisen
+[[/product]]
+
+## Pick by the anime they already love
+
+- **Watches Naruto or loves ramen scenes:** the matcha set or the tea cups, and a note promising a ramen night.
+- **Watches Studio Ghibli films:** the cozy night-in bundle with the star projector and bath salts.
+- **Reads manga:** a Kindle edition of volume 1, or an eGift card with a series suggestion.
+- **Plays games as much as they watch anime:** the Nintendo eShop gift card.
+- **Dreams of visiting Japan:** the beginner Japanese textbook. Plenty of fans start learning because of anime.
+
+## What we'd skip this close to Christmas
+
+**Large figures and box sets from third-party sellers.** They're heavy, often ship from overseas and can arrive weeks late. Save them for a birthday.
+
+**Anything listed with a delivery window rather than a date.** "Arrives Dec 22 to Jan 9" usually means January.
+
+**Last-minute bootleg merch.** Cheap listings with fast shipping are often knockoffs. A gift card is better than a fake figure.
+
 ## How to make sure it arrives in time
 
 A few minutes of checking saves a lot of Christmas Eve stress. Before you click Buy:

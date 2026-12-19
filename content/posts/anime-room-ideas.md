@@ -137,6 +137,44 @@ why: Framed posters look far more grown-up than taped ones and protect your art.
 link: https://link.amazon/B09j9I1Cz
 [[/product]]
 
+## Make it about your favorite show
+
+The five setups above give a room the anime look. The pieces below make it unmistakably yours. One or two official items from the show you love most do more than ten generic ones, and they're the difference between "anime-style room" and "oh, you're a Jujutsu Kaisen fan."
+
+[[product]]
+name: Officially licensed anime wall scroll
+why: Fabric wall scrolls are the classic way to show a favorite series. They're light, don't need frames, and hang from a single nail or adhesive hook. Search your show's name plus "wall scroll" and look for "officially licensed" in the listing, which means sharper art than bootleg prints.
+link: officially licensed anime wall scroll
+[[/product]]
+
+[[product]]
+name: Ensky Studio Ghibli jigsaw puzzle, framed
+why: Ensky makes official puzzles of Ghibli film scenes. Build one over a cozy weekend, then frame it, and you have wall art from Totoro or Spirited Away that you made yourself. It suits the soft Japanese minimal room perfectly.
+link: Ensky Studio Ghibli jigsaw puzzle
+[[/product]]
+
+[[product]]
+name: Funko Pop of your favorite character
+why: The easiest way to start a figure shelf. Funko makes Pops for nearly every big series, from One Piece to Demon Slayer. Two or three from the same show, lined up on a floating shelf, already look like a collection.
+link: Funko Pop anime One Piece Demon Slayer
+[[/product]]
+
+## Pick a setup by the anime you love
+
+- **Studio Ghibli or slice-of-life fans:** setup 1 (the cozy night-in corner) or setup 4 (the soft Japanese minimal room), plus a framed Ghibli puzzle.
+- **Jujutsu Kaisen, Chainsaw Man or Tokyo Ghoul fans:** setup 3 (the Tokyo neon desk corner). Darker shows suit neon and black.
+- **Big manga readers of One Piece, Naruto or Kagurabachi:** setup 2 (the manga library wall). Long series need real shelf space.
+- **Figure collectors:** setup 5 (the display shelf), with lighting on every shelf.
+- **Romance and shojo fans, like Fruits Basket:** setup 1 with pastel textiles and a sakura lamp.
+
+## What we'd skip
+
+**Covering every wall at once.** Ten posters from ten different shows look cluttered, not cozy. Pick one or two series and one color palette.
+
+**Bootleg posters and scrolls.** They're cheap for a reason: blurry art, wrong colors and thin fabric. Official prints cost a little more and look far better on a wall.
+
+**Cool white LED strips.** They make a room look like an office. Warm white, or a color you can change, gives that evening anime glow.
+
 ## How to put it together
 
 1. **Pick one setup** from above for the main part of the room.

@@ -148,6 +148,6 @@ If you're buying for a teen, our [anime gifts for teens](/posts/anime-gifts-for-
 
 ## Still not sure?
 
-Ask one question: "What anime are you watching right now?" Then pick volume 1 of that manga or a Funko Pop of its main character. If you can't ask, the ramen bowl set and snack box are the safest gifts on this list.
+Ask one question: "What anime are you watching right now?" Then pick volume 1 of that manga or a Funko Pop of its main character. If you can't ask, the ramen bowl set and snack box are the safest gifts on this list. Add a short note about why you picked it, and even the smallest gift feels personal.
 
 Got a bigger budget? See our [best manga box sets to gift](/posts/best-manga-box-sets-to-gift/), or browse [anime gifts for him](/posts/anime-gifts-for-him/) and [anime gifts for her](/posts/anime-gifts-for-her/).

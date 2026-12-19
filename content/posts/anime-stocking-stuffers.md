@@ -123,6 +123,46 @@ why: Tiny rests shaped like fish, cats or flowers. It is a small upgrade for any
 link: https://link.amazon/B03vVke05
 [[/product]]
 
+## Small things from their favorite show
+
+The tiniest gifts feel biggest when they're from a show the person actually loves. These official picks are usually around the $15 mark or under, but check the current price before you buy.
+
+[[product]]
+name: Manga volume 1 of their favorite series
+why: A single new manga volume usually lists at about $10 to $13, which makes it the best stocking stuffer in anime. Pick volume 1 of a show they watch but haven't read: Spy x Family, Frieren and Kagurabachi are all great starting points. It also fits neatly in a stocking.
+link: Spy x Family Vol 1 manga
+[[/product]]
+
+[[product]]
+name: Funko Pocket Pop keychain
+why: A tiny version of a Funko Pop on a keychain, made for many popular series. It clips onto a backpack or keys, so they see it every day. Search their favorite character's name plus "Pocket Pop keychain".
+link: Funko Pocket Pop keychain anime
+[[/product]]
+
+[[product]]
+name: FiGPiN collectible enamel pin
+why: Licensed, numbered enamel pins for Naruto, Demon Slayer, My Hero Academia and many more. Collectors love them because each pin has its own code, and they're the perfect size for the toe of a stocking.
+link: FiGPiN anime enamel pin
+[[/product]]
+
+## Pick by the anime they already love
+
+- **Naruto fans:** a FiGPiN pin, plus the chopstick rests for their next ramen night.
+- **Spy x Family fans:** volume 1 of the manga. Anya fans will love it.
+- **Demon Slayer or Jujutsu Kaisen fans:** a Pocket Pop keychain or a blind box figure from the series.
+- **Studio Ghibli fans:** washi tape and an omamori charm for a soft, cozy stocking.
+- **Not sure what they watch?** Pocky, Japanese candy and a kendama. Everyone loves those.
+
+If you're filling a stocking for an adult fan, one official item from their show plus some Japanese snacks is the sweet spot. It feels thoughtful, and it costs far less than a single big gift. For a teen, add a pin or a keychain they can show off at school.
+
+## What we'd skip
+
+**Bootleg keychains and figures.** They're everywhere at this price, often with blurry faces and wrong colors. Fans notice. Look for "officially licensed" or known makers like Funko and FiGPiN.
+
+**Too much candy and nothing else.** Snacks are great, but one small keepsake from their favorite show is what they'll remember.
+
+**Anything tiny for small children.** Charms, pins and mini figures have small parts. Save them for teens and adults.
+
 ## How to fill an anime stocking in 4 steps
 
 A great stocking has a little bit of everything. Use this simple formula:
