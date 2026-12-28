@@ -19,30 +19,35 @@ These are the best gifts under $30, because they're personal. You just need the 
 name: Volume 1 of their favorite manga
 why: A single new manga volume usually costs about $10 to $13, which makes it the best value gift in anime. Pick volume 1 of a show they've watched but not read, like Spy x Family, Jujutsu Kaisen, Frieren or Kagurabachi. If they love it, you've also solved their next five birthdays.
 link: https://link.amazon/B05HX7ev5
+asin: 1974747247
 [[/product]]
 
 [[product]]
 name: Funko Pop of their favorite character
 why: Funko makes Pops for nearly every big series: Demon Slayer, One Piece, Naruto, My Hero Academia, Jujutsu Kaisen and more. Search the character's name and "Funko Pop". It's the easiest way to give a figure without knowing anything about figure collecting.
 link: Funko Pop anime Demon Slayer One Piece Naruto
+asin: B083MC39H5
 [[/product]]
 
 [[product]]
 name: Banpresto Q Posket figure
 why: Q Posket is a Banpresto line of cute, big-eyed figures of popular characters from series like Demon Slayer and Jujutsu Kaisen. They're officially licensed, nicely painted and often priced around the $20 mark. A great pick for fans who find Funko too cartoony.
 link: Banpresto Q Posket figure Demon Slayer Jujutsu Kaisen
+asin: B0BXB884V7
 [[/product]]
 
 [[product]]
 name: FiGPiN collectible enamel pin
 why: Licensed, numbered enamel pins for Naruto, Demon Slayer, My Hero Academia and many more. Each one has a unique code, so collectors take them seriously. Pins are the classic small anime gift for a backpack or jacket.
 link: FiGPiN anime enamel pin
+asin: B07N1KJ811
 [[/product]]
 
 [[product]]
 name: Acrylic figure stand
 why: A flat, clear acrylic standee of a character, a very popular merch type in Japan. Cheap, small and easy to find for most series. Search the show's name plus "acrylic stand" and check it's licensed.
 link: https://link.amazon/B01JNImy3
+asin: B093KD7PJD
 [[/product]]
 
 ## For the hands-on fan
@@ -51,18 +56,21 @@ link: https://link.amazon/B01JNImy3
 name: Bandai Entry Grade RX-78-2 Gundam model kit
 why: A snap-together robot from the original Gundam anime. Entry Grade kits are pre-colored and made to build by hand without tools, so it's a satisfying one-evening project for teens and adults. It's often the gift that starts a whole new hobby.
 link: Bandai Entry Grade RX-78-2 Gundam model kit
+asin: B089RY41V6
 [[/product]]
 
 [[product]]
 name: Studio Ghibli jigsaw puzzle (smaller size)
 why: Official Ghibli puzzles show scenes from Totoro, Spirited Away and other films, and they look lovely framed. Smaller piece counts are usually the ones under $30, and they make a cozy weekend project.
 link: Studio Ghibli jigsaw puzzle 500 pieces
+asin: B0002YN0F6
 [[/product]]
 
 [[product]]
 name: How to draw manga book
 why: For the fan who doodles characters in their notebook. A good beginner book teaches faces, expressions and poses step by step. Add a pack of fine liner pens and it feels like a full gift.
 link: https://link.amazon/B0gDw59jX
+asin: B09ZCTWDH8
 [[/product]]
 
 ![A glowing manga panel light box on a nightstand](/images/anime-gifts-under-30-2.jpg)
@@ -75,30 +83,35 @@ These work even if you can't find out their favorite show.
 name: Ramen bowl set with chopsticks (safe bet)
 why: A big ceramic bowl, spoon and chopsticks. It makes instant noodles feel like a ramen scene from Naruto, and every fan eats ramen. Practical, pretty and hard to get wrong.
 link: https://link.amazon/B04PwnJki
+asin: B085QLHPBG
 [[/product]]
 
 [[product]]
 name: Japanese snack box (safe bet)
 why: A box of Japanese candy, chips and drinks, the kind characters eat on screen. Great for sharing at a watch party and fun to unbox. The safest gift on this list.
 link: https://link.amazon/B014jKkXz
+asin: B0GZTB357C
 [[/product]]
 
 [[product]]
 name: Bento lunch box (safe bet)
 why: A leak-proof, compartment lunch box that makes packed lunches feel like a slice-of-life anime. Good for students and office workers alike.
 link: https://link.amazon/B07aV9kXj
+asin: B09MT4WTCL
 [[/product]]
 
 [[product]]
 name: Onigiri rice ball mold kit
 why: Pairs with the bento box. Onigiri show up in countless anime, and these molds make neat triangle rice balls in seconds. A fun, cheap add-on for the fan who likes cooking.
 link: https://link.amazon/B0cvClovo
+asin: B0G8V3Q4PG
 [[/product]]
 
 [[product]]
 name: Manga panel LED light box (safe bet)
 why: A small glowing light box with a manga-style panel. It looks great on a desk or nightstand and works as a night light.
 link: https://link.amazon/B00TablED
+asin: B0GFPBMXS3
 [[/product]]
 
 ![A bento box and onigiri mold on a kitchen counter](/images/anime-gifts-under-30-3.jpg)
@@ -109,12 +122,14 @@ link: https://link.amazon/B00TablED
 name: Anime socks pack (safe bet)
 why: Fun anime-style socks are a classic small gift, and fans actually wear them. Character socks for big series are easy to find too.
 link: https://link.amazon/B03T1qi8u
+asin: B0BG437T9H
 [[/product]]
 
 [[product]]
 name: Itabag pin display backpack
 why: A backpack with a clear window for showing off pins. Pair it with one FiGPiN pin and you've started their collection. Many sit right around the $30 line, so check the price.
 link: https://link.amazon/B0fJSAyiQ
+asin: B0CQT2NFMT
 [[/product]]
 
 ## Three easy gift bundles around $30

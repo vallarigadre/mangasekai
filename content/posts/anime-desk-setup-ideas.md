@@ -25,6 +25,7 @@ ASUS made a full TUF Gaming x Demon Slayer line, and it's one of the few anime c
 name: ASUS TUF Gaming x Demon Slayer L.E. Tanjiro Kamado Gaming Mouse
 why: A wired ergonomic mouse with a 7,000 dpi optical sensor, seven programmable buttons and Aura Sync RGB, dressed in Tanjiro's style. Save it for the fan whose favorite character is still Tanjiro after every new season.
 link: ASUS TUF Gaming Demon Slayer Tanjiro mouse
+asin: B0B84G16R7
 [[/product]]
 
 [[product]]
@@ -37,6 +38,7 @@ link: ASUS TUF Gaming Demon Slayer Nezuko headset
 name: ASUS TUF Gaming x Demon Slayer L.E. Hashibira Inosuke Mouse Pad
 why: The loudest piece of the set, built around Inosuke and his boar mask. It's the easy way to add the Demon Slayer look to a desk that already has a good mouse and keyboard. A smart gift if you're not sure what gear they own.
 link: ASUS TUF Gaming Demon Slayer Inosuke mouse pad
+asin: B0B8G3L3YN
 [[/product]]
 
 [[product]]
@@ -53,24 +55,28 @@ Razer's Pokémon Edition gear was Asia-only at first, then launched in the US, L
 name: Razer BlackWidow V4 X Pokémon Edition
 why: A full-size wired mechanical keyboard with clicky switches, RGB lighting and artwork featuring Bulbasaur, Charmander and Squirtle. Note the clicky switches are loud, which matters in a shared bedroom or dorm.
 link: Razer BlackWidow V4 X Pokemon Edition keyboard
+asin: B0FCVB8QNR
 [[/product]]
 
 [[product]]
 name: Razer Cobra Pokémon Edition
 why: A wired, symmetrical mouse that weighs about 58 grams, so it suits small hands and fast games. Its shape works for both lefties and righties, which makes it an easy gift when you don't know how someone holds a mouse.
 link: Razer Cobra Pokemon Edition mouse
+asin: B0FCVF8CCV
 [[/product]]
 
 [[product]]
 name: Razer Kraken V4 X Pokémon Edition
 why: A wired RGB headset that swaps Razer's usual green for Pikachu yellow, with 7.1 surround support. It finishes the set for the fan who plays online.
 link: Razer Kraken V4 X Pokemon Edition headset
+asin: B0FCVFBWVX
 [[/product]]
 
 [[product]]
 name: PowerA Enhanced Wireless Controller, Pokémon: Pikachu Vortex
 why: An officially licensed Switch controller with a rechargeable battery rated for up to 30 hours, motion controls and two mappable back buttons. It turns a study desk into a Switch corner after homework. PowerA also makes a Pikachu vs. Gengar version listed as compatible with Switch 2, so check which console they have.
 link: PowerA Enhanced Wireless Controller Pokemon Pikachu Vortex
+asin: B0B4KJCYJ2
 [[/product]]
 
 ![A bright gaming desk with a white mechanical keyboard, a light mouse, a yellow headset on a stand and a handheld console beside a small potted plant](/images/anime-desk-setup-ideas-2.jpg)
@@ -83,12 +89,14 @@ Not everyone wants to replace a keyboard they already like. For these fans, the 
 name: Paladone One Piece Straw Hat Light
 why: A posable desk lamp shaped like Luffy's straw hat, about 10.9 inches tall and powered by USB. It gives real reading light, not just decor. We'd hand this to the friend who watches every new episode and owns a pile of volumes.
 link: Paladone One Piece Straw Hat Light
+asin: B0DYK7N5LN
 [[/product]]
 
 [[product]]
 name: Paladone Naruto Shippuden Logo Light
 why: A light box about 11.8 inches wide with the Naruto Shippuden logo, running on USB or three AAA batteries, with steady and pulsing modes. It can stand on a shelf or mount on the wall above a monitor. Stock comes and goes, so grab it when you see it.
 link: Paladone Naruto Shippuden Logo Light
+asin: B0C7LXHRT7
 [[/product]]
 
 For a bigger Naruto build, Higround released a Naruto Shippuden keyboard collection with VIZ Media, sold on Higround's own site rather than Amazon.
@@ -107,6 +115,7 @@ link: MSI Agility GD20 Frieren Edition mouse pad
 name: ABYstyle Jujutsu Kaisen Group XXL Mousepad
 why: A full desk mat, roughly 35.5 by 15.75 inches, with the Jujutsu Kaisen cast. It covers the keyboard and mouse area, so one item themes the whole desk. A strong pick for older teens and college students who want their study corner to feel like Jujutsu High.
 link: ABYstyle Jujutsu Kaisen Group XXL Mousepad
+asin: B0H3C3PCB9
 [[/product]]
 
 ## Pick by the anime they already love
@@ -126,12 +135,14 @@ The licensed pieces are the stars. Two plain add-ons keep the desk looking like 
 name: Under-desk cable management tray
 why: Screws or clamps under the desk and hides the power strip and cables. Collab gear looks twice as good when the wires disappear, and it takes ten minutes to install.
 link: under desk cable management tray
+asin: B091PQ6WJW
 [[/product]]
 
 [[product]]
 name: Headset stand with USB hub
 why: Gives a licensed headset a place to sit on display instead of hanging off the monitor. A model with built-in USB ports also frees up a spot for the controller cable.
 link: headset stand with USB hub
+asin: B07DR59JLP
 [[/product]]
 
 ![A calm study desk by a window with a fantasy art mouse pad, an open notebook, a warm desk lamp and a mug of tea](/images/anime-desk-setup-ideas-3.jpg)

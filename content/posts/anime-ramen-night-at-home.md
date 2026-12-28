@@ -19,18 +19,21 @@ Real ramen bowls are big, wide and deep, around 1 to 1.5 liters. A regular cerea
 name: Large ceramic ramen bowl set (2 or 4)
 why: Look for sets that include a ramen spoon and chopsticks. Darker glazes, like deep blue, black or rust, hide stains and look the most like a real ramen shop. A set of two suits a date night, a set of four suits a watch party.
 link: large ceramic ramen bowl set with spoon chopsticks
+asin: B085QLHPBG
 [[/product]]
 
 [[product]]
 name: Naruto Ichiraku-style ramen bowl
 why: For the Naruto fan, nothing beats eating out of a bowl inspired by Ichiraku Ramen, the shop Naruto visits again and again. Search for officially licensed Naruto ramen bowls, which often come with chopsticks. It's also a great gift on its own.
 link: Naruto Ichiraku ramen bowl official
+asin: B08MX7J3K6
 [[/product]]
 
 [[product]]
 name: Reusable chopsticks set
 why: Lightweight, dishwasher-safe chopsticks with a textured tip make slippery noodles much easier to handle, especially for friends who don't use chopsticks often.
 link: reusable dishwasher safe chopsticks set
+asin: B0BDG62H61
 [[/product]]
 
 ![Small bowls of ramen toppings on a wooden table, seen from above](/images/anime-ramen-night-at-home-2.jpg)
@@ -43,18 +46,21 @@ Here's the secret most fans figure out eventually: good instant ramen plus fresh
 name: Ichiran instant ramen
 why: The instant version of Ichiran, the famous Japanese tonkotsu ramen chain known for its solo booths. Thin noodles, a rich pork broth and their signature red spice packet. It's pricier than regular instant ramen, which makes it a special-night pick rather than an everyday one.
 link: Ichiran instant ramen tonkotsu
+asin: B0CSDXG8XK
 [[/product]]
 
 [[product]]
 name: Nissin Raoh ramen
 why: Thicker, chewier noodles than typical instant ramen, closer to what you get in a shop, in flavors like tonkotsu and soy sauce. A great value pick for feeding a group.
 link: Nissin Raoh ramen variety
+asin: B079T2XXBM
 [[/product]]
 
 [[product]]
 name: Sapporo Ichiban ramen
 why: The classic, affordable Japanese instant ramen found in many US grocery stores. It's the one to buy in bulk for the friend who wants ramen every week, and it takes toppings beautifully.
 link: Sapporo Ichiban ramen variety pack
+asin: B01N5CVNQ8
 [[/product]]
 
 ## The toppings toolkit
@@ -65,18 +71,21 @@ The toppings are what turn noodles into an anime bowl. The star is the marinated
 name: Egg cooker or soft-boiled egg timer
 why: Getting a jammy yolk is all about timing. An electric egg cooker or a color-change egg timer gets it right every time, which matters when you're making six eggs for friends.
 link: egg cooker soft boiled
+asin: B0D3W6XGLR
 [[/product]]
 
 [[product]]
 name: Ramen noodle strainer basket
 why: The long-handled mesh basket ramen chefs use. You cook and drain each portion separately, so nobody's noodles go soggy while they wait. It also makes you look like you know what you're doing.
 link: ramen noodle strainer basket long handle
+asin: B0F4JYXZNG
 [[/product]]
 
 [[product]]
 name: Ivan Ramen cookbook
 why: Written by Ivan Orkin, an American chef who opened a ramen shop in Tokyo. It explains broths, noodles and toppings in a way home cooks can follow, and it's a great read even if you only make one recipe from it.
 link: Ivan Ramen cookbook Ivan Orkin
+asin: 1607744465
 [[/product]]
 
 ## Set the scene
@@ -85,12 +94,14 @@ link: Ivan Ramen cookbook Ivan Orkin
 name: Japanese noren door curtain
 why: A noren is the split fabric curtain that hangs in the doorway of ramen shops in anime. Hang one in your kitchen doorway for an instant ramen-shop feel. It also looks great in photos.
 link: japanese noren door curtain
+asin: B0HCBG8M1F
 [[/product]]
 
 [[product]]
 name: Paper lanterns or warm string lights
 why: Warm, low light makes the table feel like a late-night food stall. Switch off the big overhead light and let the lanterns and the TV do the work.
 link: warm white string lights paper lantern
+asin: B00JR5N0JM
 [[/product]]
 
 ![Ramen bowls on a coffee table for a cozy anime night](/images/anime-ramen-night-at-home-3.jpg)

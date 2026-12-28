@@ -95,6 +95,18 @@ def parse_post(path):
     return meta
 
 
+ASIN_RE = re.compile(r"^[A-Z0-9]{10}$")
+
+
+def asin_of(f, link):
+    """The Amazon product ID: the `asin:` line, or taken from a full /dp/ link. Empty if there is none."""
+    a = f.get("asin", "").upper()
+    if not a:
+        m = re.search(r"amazon\.com/(?:[^?#]*/)?(?:dp|gp/product)/([A-Z0-9]{10})(?![A-Z0-9])", link)
+        a = m.group(1) if m else ""
+    return a if ASIN_RE.match(a) else ""
+
+
 PRODUCT_RE = re.compile(r"^\[\[product\]\]\n(.*?)\n\[\[/product\]\]", re.S | re.M)
 
 
@@ -108,10 +120,15 @@ def render_product(block, counter):
     store = f.get("store", "Amazon")
     link = amazon_link(f.get("link", f.get("name", ""))) if store == "Amazon" else f.get("link", "#")
     price = f'<span class="p-price">{esc(f["price"])}</span>' if f.get("price") else ""
+    asin = asin_of(f, link) if store == "Amazon" else ""
+    # A search link would open a list, so the photo opens the product it shows.
+    photo_link = f"https://www.amazon.com/dp/{asin}?tag={SITE['amazon_tag']}" if "amazon.com/s?" in link else link
+    photo = (f'<a class="p-img" data-asin="{asin}" href="{esc(photo_link)}" target="_blank" rel="sponsored nofollow noopener" aria-hidden="true" tabindex="-1"></a>'
+             if asin else "")
     return (
         f'<div class="product">'
         f'<div class="p-num">{n:02d}</div>'
-        f'<div class="p-body"><h3>{esc(f.get("name",""))}</h3>'
+        f'{photo}<div class="p-body"><h3>{esc(f.get("name",""))}</h3>'
         f'<p>{esc(f.get("why",""))}</p>'
         f'<div class="p-foot">{price}'
         f'<a class="btn" href="{esc(link)}" target="_blank" rel="sponsored nofollow noopener">Check price on {esc(store)}</a>'
@@ -135,6 +152,23 @@ def md_to_html(text):
     for k, v in placeholders.items():
         out = out.replace(f"<p>{k}</p>", v).replace(k, v)
     return out
+
+
+# Fills each product box with Amazon's own photo. A box with no photo keeps its normal look.
+AMAZON_IMAGES_JS = """<script>
+(function(){
+  var boxes=document.querySelectorAll(".p-img[data-asin]"),ids=[];
+  if(!boxes.length||!window.fetch)return;
+  boxes.forEach(function(e){if(ids.indexOf(e.dataset.asin)<0)ids.push(e.dataset.asin)});
+  for(var k=0;k<ids.length;k+=10)fetch("/api/covers?asins="+ids.slice(k,k+10).join(",")).then(function(r){return r.ok?r.json():{}}).then(function(m){
+    boxes.forEach(function(e){
+      var u=m[e.dataset.asin];if(!u||e.firstChild)return;
+      var i=new Image();i.alt="";i.onload=function(){e.appendChild(i);e.closest(".product").classList.add("has-img")};i.src=u;
+    });
+  }).catch(function(){});
+})();
+</script>
+"""
 
 
 # ---------------- layout ----------------
@@ -205,7 +239,7 @@ def page(title, body, description="", path="/", og_type="website", image=""):
 const b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');
 b.addEventListener('click',()=>{{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}});
 </script>
-<script defer src="https://blog.thebookishgirl.in/t.js" data-site="ms" data-endpoint="https://blog.thebookishgirl.in/api/t"></script>
+{AMAZON_IMAGES_JS if 'data-asin="' in body else ''}<script defer src="https://blog.thebookishgirl.in/t.js" data-site="ms" data-endpoint="https://blog.thebookishgirl.in/api/t"></script>
 </body>
 </html>"""
 

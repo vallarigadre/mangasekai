@@ -25,24 +25,28 @@ Manga is the gift that keeps them busy longest, and it's often cheaper than you 
 name: Spy x Family manga volume 1
 why: A spy, an assassin and a mind-reading little girl pretend to be a family. It's funny, warm and very easy to follow, which makes it one of the best first manga for younger teens. If they've watched the anime, they'll love seeing the original art.
 link: Spy x Family Vol 1 manga
+asin: 1974715469
 [[/product]]
 
 [[product]]
 name: My Hero Academia Box Set 1
 why: Volumes 1 to 20 in one box. My Hero Academia is a superhero school story with a big heart, and it's one of the most popular series with middle and high schoolers. The series is finished, so there's a clear end to work toward.
 link: My Hero Academia Box Set 1
+asin: 1974735990
 [[/product]]
 
 [[product]]
 name: Kagurabachi manga volume 1
 why: One of the hottest new action manga, about a young swordsman out for revenge. It's still early in its run, so a teen can start from volume 1 and own the whole series as it comes out. It has a fair amount of violence, so it's a better fit for older teens.
 link: Kagurabachi Vol 1
+asin: 1974747247
 [[/product]]
 
 [[product]]
 name: Kindle Paperwhite
 why: The best gift for a teen who reads a lot. It holds hundreds of manga volumes, has no social media or games to distract them, and it's easier on the eyes at night than a phone. You can add a gift card so they can pick their own series.
 link: Kindle Paperwhite
+asin: B0CFPJYX7P
 [[/product]]
 
 Want the full story in one box? See our [best manga box sets to gift](/posts/best-manga-box-sets-to-gift/) guide.
@@ -53,18 +57,21 @@ Want the full story in one box? See our [best manga box sets to gift](/posts/bes
 name: Bandai Entry Grade RX-78-2 Gundam model kit
 why: A snap-together robot model from the Gundam anime. Entry Grade kits need no glue, no paint and no tools, the parts are already colored, and a teen can finish one in an evening. It's a screen-free hobby that a lot of teens get hooked on, and the next kit is an easy gift for later.
 link: Bandai Entry Grade RX-78-2 Gundam model kit
+asin: B089RY41V6
 [[/product]]
 
 [[product]]
 name: Funko Pop of their favorite character
 why: Funko makes Pops for nearly every popular series, from Demon Slayer to My Hero Academia. They're affordable, easy to get right (just search the character's name) and look great on a shelf. If you know their favorite character, this is the safest gift on the list.
 link: Funko Pop anime My Hero Academia Demon Slayer
+asin: B0727X8Y5Q
 [[/product]]
 
 [[product]]
 name: FiGPiN collectible enamel pin
 why: Licensed, numbered enamel pins for series like Naruto, Demon Slayer and My Hero Academia. Teens put them on backpacks and ita bags, and collecting them is half the fun. A perfect stocking stuffer.
 link: FiGPiN anime enamel pin
+asin: B07N1KJ811
 [[/product]]
 
 ![A backpack with a clear window full of enamel pins](/images/anime-gifts-for-teens-2.jpg)
@@ -75,12 +82,14 @@ link: FiGPiN anime enamel pin
 name: LED strip lights
 why: The single most requested teen room upgrade. Stick them behind a bed or desk and change the color from a phone app. Purple, pink and blue glows make any room look like an anime bedroom at night.
 link: led strip lights app control bedroom
+asin: B09V366BDY
 [[/product]]
 
 [[product]]
 name: Officially licensed anime wall scroll
 why: Fabric wall scrolls are lighter than framed posters and don't damage walls. Search their favorite series plus "wall scroll" and look for "officially licensed" in the listing, which means sharper art than bootlegs.
 link: officially licensed anime wall scroll
+asin: B08KC1W46K
 [[/product]]
 
 ## Things to wear and carry
@@ -89,12 +98,14 @@ link: officially licensed anime wall scroll
 name: Officially licensed anime hoodie
 why: Official hoodies exist for most big series, including Jujutsu Kaisen, Demon Slayer and Spy x Family. Search the show's name plus "officially licensed hoodie". Logo designs are a safe bet for teens who don't want to look like they're wearing a costume to school.
 link: officially licensed anime hoodie Demon Slayer Spy x Family
+asin: B0GM79198P
 [[/product]]
 
 [[product]]
 name: Pin backpack (itabag)
 why: A backpack with a clear front window for showing off pins and badges. It pairs perfectly with the FiGPiN pins above, and filling it up becomes a long-running hobby.
 link: ita bag backpack clear window
+asin: B0CQT2NFMT
 [[/product]]
 
 ![An open Japanese snack box on a bed for a sleepover](/images/anime-gifts-for-teens-3.jpg)
@@ -105,12 +116,14 @@ link: ita bag backpack clear window
 name: Japanese snack box
 why: Japanese chips, candy and drinks, the kind characters eat on screen. Great for a sleepover or watch party with friends, and it works even if you have no idea what they watch.
 link: japanese snack box variety
+asin: B0GZTB357C
 [[/product]]
 
 [[product]]
 name: Ramen bowl set
 why: Teens love making instant ramen. A real ramen bowl with chopsticks makes it feel like a scene from Naruto, and it's practical too.
 link: ceramic ramen bowl set with chopsticks
+asin: B085QLHPBG
 [[/product]]
 
 ## Pick by the anime they already love

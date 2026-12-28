@@ -29,30 +29,35 @@ These are the ones to pick when you want the gift to feel finished.
 name: Demon Slayer Complete Box Set
 why: All 23 volumes, plus an exclusive booklet and a double-sided poster. The story is tight, ends properly and reads fast, so it suits teens and adults alike. If they've only seen the anime, the manga takes them past where the show is, all the way to the ending.
 link: Demon Slayer Complete Box Set volumes 1-23
+asin: 1974725952
 [[/product]]
 
 [[product]]
 name: Fullmetal Alchemist Complete Box Set
 why: All 27 volumes, the novel The Ties That Bind and a two-sided poster. This is the one we'd hand to someone who says they "don't really read manga". It has brothers, alchemy, war and a near-perfect ending. Fans of the Brotherhood anime will know the story, and that's part of the joy.
 link: Fullmetal Alchemist Complete Box Set
+asin: 1421541955
 [[/product]]
 
 [[product]]
 name: Death Note Complete Box Set
 why: Volumes 1 to 12, plus Death Note 13: How to Read, a guidebook full of character files and extras. It's a cat-and-mouse thriller, not a fighting series, so it's a smart pick for someone who likes crime shows more than battles. It's also the most compact complete set on this list.
 link: Death Note Complete Box Set
+asin: 142152581X
 [[/product]]
 
 [[product]]
 name: Jujutsu Kaisen Complete Box Set
 why: Volume 0 plus volumes 1 to 30, the full series, released in late October 2026. It's the big gift of this season and the priciest box here, so save it for the fan who rewatches the Shibuya arc. Volume 0 is the prequel the movie was based on, which makes this set feel extra complete.
 link: Jujutsu Kaisen Complete Box Set
+asin: 1974769356
 [[/product]]
 
 [[product]]
 name: Delicious in Dungeon Complete Box Set
 why: All 14 volumes in a box styled like the treasure chest monster from the story. It's a cozy fantasy about cooking the monsters you fight, and it's the one to get for a fan who prefers charm and world-building over dark drama.
 link: Delicious in Dungeon Complete Box Set
+asin: B0D91K43HK
 [[/product]]
 
 ![Manga volumes with bookends and a clip-on book light](/images/best-manga-box-sets-to-gift-2.jpg)
@@ -65,24 +70,28 @@ Pick these when the person loves a long-running show and you want to give them t
 name: One Piece Box Set 1: East Blue and Baroque Works
 why: Volumes 1 to 23, the whole opening of Luffy's journey. One Piece is over 100 volumes long, so starting from a box is the only sane way in. If they love the live-action show or the anime, this covers the early arcs they already know and like.
 link: One Piece Box Set 1 East Blue and Baroque Works
+asin: 1421560747
 [[/product]]
 
 [[product]]
 name: Naruto Box Set 1
 why: Volumes 1 to 27, the full first part of the story before the time skip. It usually works out to one of the lowest prices per volume of any set, which makes it the best value way to start a big shonen series.
 link: Naruto Box Set 1 volumes 1-27
+asin: 1421525828
 [[/product]]
 
 [[product]]
 name: My Hero Academia Box Set 1
 why: Volumes 1 to 20. A good fit for younger teens who love superheroes. It's bright, hopeful and easy to follow, and the series is now finished, so there's a clear end to aim for.
 link: My Hero Academia Box Set 1
+asin: 1974735990
 [[/product]]
 
 [[product]]
 name: Chainsaw Man Box Set
 why: Volumes 1 to 11, the complete first part of the story, with a double-sided poster. Part 1 has a real ending, so this box feels whole even though the series continues with a new lead. It's violent and weird in the best way, so it's for older teens and adults only.
 link: Chainsaw Man Box Set volumes 1-11
+asin: 1974741427
 [[/product]]
 
 ## Pick by the anime they already love
@@ -104,12 +113,14 @@ A box set already feels generous. One small add-on makes it feel thought through
 name: Heavy metal bookends
 why: A 20-plus volume box takes up real shelf space. A pair of black bookends keeps it from leaning, and the books stay out on display after the box is opened.
 link: heavy metal bookends black
+asin: B000VW3YLE
 [[/product]]
 
 [[product]]
 name: Rechargeable clip-on book light
 why: Manga gets read in bed. A warm clip-on light means they can binge volume 7 at midnight without waking anyone.
 link: rechargeable clip on book light
+asin: B07Q87WJ7M
 [[/product]]
 
 [[product]]

@@ -31,6 +31,7 @@ link: Loungefly Studio Ghibli mini backpack
 name: Ensky Studio Ghibli jigsaw puzzle
 why: Ensky makes official puzzles of Ghibli film scenes, and they look beautiful framed once they're finished. A great cozy-weekend gift, especially for someone who likes slow hobbies. Smaller piece counts make a relaxing first puzzle.
 link: Ensky Studio Ghibli jigsaw puzzle
+asin: B07CZXN51F
 [[/product]]
 
 ## For her room
@@ -39,18 +40,21 @@ link: Ensky Studio Ghibli jigsaw puzzle
 name: Sakura tree LED lamp
 why: A small cherry blossom tree that glows warm pink. It works as a night light, looks lovely in photos and gives any room that soft slice-of-life anime evening feel. One of our safest picks for someone whose favorite show you don't know.
 link: https://link.amazon/B06oolCr3
+asin: B09FGV85F5
 [[/product]]
 
 [[product]]
 name: Plush throw blanket in a soft pastel
 why: Every anime marathon needs a blanket. Look for soft minky or sherpa in pastel pink, lavender or cream. Pair it with the lamp and you have a whole cozy night in.
 link: https://link.amazon/B05eafOMH
+asin: B07HF379GF
 [[/product]]
 
 [[product]]
 name: Spy x Family Anya plush
 why: Anya from Spy x Family is one of the most loved characters in recent anime, and her expressions are a whole meme culture. A licensed Anya plush is funny and cute at the same time, and it suits fans from teens to adults.
 link: Spy x Family Anya Forger plush official
+asin: B0BN4W8WF6
 [[/product]]
 
 ![A moon necklace, washi tape, stationery and an iced coffee glass cup](/images/anime-gifts-for-her-2.jpg)
@@ -61,18 +65,21 @@ link: Spy x Family Anya Forger plush official
 name: Dainty moon or star necklace
 why: Celestial jewelry fits the magical girl vibe of Sailor Moon without shouting it. It's subtle enough for work and easy to wear every day, which is the whole point of a good jewelry gift.
 link: https://link.amazon/B05V4dzlY
+asin: B0DQVD92SH
 [[/product]]
 
 [[product]]
 name: Officially licensed Spy x Family hoodie
 why: Licensed Spy x Family hoodies feature the Forger family, often in soft colors like pink. It's a cozy, wearable way to show her fandom, and the show is light and funny, so the designs are too. Look for "officially licensed" in the title.
 link: Spy x Family officially licensed hoodie women
+asin: B0BVFZH61Y
 [[/product]]
 
 [[product]]
 name: Itabag backpack
 why: A backpack with a clear window to show off a collection of pins and badges. In Japan, filling an ita bag with one character is a whole fan tradition. Pair it with a few pins from her favorite show to start the collection.
 link: https://link.amazon/B03Orh686
+asin: B0CQT2NFMT
 [[/product]]
 
 ## For the reader
@@ -83,12 +90,14 @@ If she loves romance or slice-of-life anime, manga is the next step. These are c
 name: Fruits Basket Collector's Edition
 why: Fruits Basket is one of the most loved shojo manga ever, and the 2019 anime brought it a whole new generation of fans. The Collector's Edition collects the story in 12 larger volumes with nicer paper, so it's both a great read and a pretty shelf. Start her with volume 1 or gift several at once.
 link: Fruits Basket Collector's Edition volume 1
+asin: 0316360163
 [[/product]]
 
 [[product]]
 name: Spy x Family manga volume 1
 why: Funny, warm and easy to follow, Spy x Family is one of the best first manga for someone new to reading it. Volume 1 is cheap and a perfect stocking-sized gift, and she'll ask for volume 2 by herself.
 link: Spy x Family Vol 1 manga
+asin: 1974715469
 [[/product]]
 
 ## For the artist
@@ -99,12 +108,14 @@ A lot of anime fans sketch their favorite characters. These are the supplies the
 name: Alcohol marker set for drawing
 why: Alcohol markers are what manga and fan artists use for smooth, streak-free color. A beginner set with a blending pen is plenty to start, and the colors look exactly like the art she sees online.
 link: https://link.amazon/B04DUkCvI
+asin: B0FCS6M53X
 [[/product]]
 
 [[product]]
 name: How to draw manga book
 why: Pairs perfectly with the markers for a ready-made art gift. A good beginner book covers faces, expressions and poses step by step, so she can start drawing her own characters right away.
 link: https://link.amazon/B0e84ICw5
+asin: B09ZCTWDH8
 [[/product]]
 
 ![Alcohol markers and a sketchbook with cute doodles](/images/anime-gifts-for-her-3.jpg)

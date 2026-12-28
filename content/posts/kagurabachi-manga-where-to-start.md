@@ -36,18 +36,21 @@ The English paperbacks are published by VIZ Media under its Shonen Jump imprint,
 name: Kagurabachi, Vol. 1
 why: The place to start. It sets up Chihiro, his father, the enchanted blades and the revenge story in one fast, tight volume. If you only buy one to test whether you (or the person you're gifting) will like it, make it this. Most readers know by the last page.
 link: https://link.amazon/B06XyF8og
+asin: 1974747247
 [[/product]]
 
 [[product]]
 name: Kagurabachi, Vols. 2 to 4
 why: This is where most readers get hooked for good. The world opens up, the fights get bigger and the series finds its rhythm. Buying three together is the best way to binge, and it saves going back for the next one a day later.
 link: https://link.amazon/B0hImR5rG
+asin: 1974752712
 [[/product]]
 
 [[product]]
 name: The newest Kagurabachi English volumes
 why: VIZ releases a new English volume every few months, a little behind Japan. Check the newest volume number on the listing before you buy, so you don't gift a volume they already own. If they're caught up on the books, the latest volume is the perfect small gift.
 link: https://link.amazon/B0h9iSbTD
+asin: 1974768457
 [[/product]]
 
 ## Paperback or Kindle?
@@ -62,6 +65,7 @@ Plenty of fans do both: read on Kindle, then buy the paperbacks of the series th
 name: Kindle Paperwhite
 why: A glare-free e-reader with a long battery life and no distracting apps. Manga reads well on it, and a whole series fits in a jacket pocket. A great gift for someone who reads a lot of manga, not just Kagurabachi.
 link: https://link.amazon/B0eF6IMIV
+asin: B0CFPJYX7P
 [[/product]]
 
 For a full comparison of screen sizes and color models, see our guide to the [best e-readers for manga](/posts/best-e-readers-for-manga/).
@@ -84,12 +88,14 @@ If you're building a gift around the series, add one small thing that matches it
 name: Manga bookends (set of 2)
 why: Kagurabachi is still running, so the shelf is going to keep growing. Heavy black metal bookends keep the row standing straight and suit the series' black and red covers.
 link: https://link.amazon/B08lNGJoi
+asin: B0DWH1JQKR
 [[/product]]
 
 [[product]]
 name: Katana-style letter opener or desk display
 why: A small nod to the enchanted blades that works on any desk. Look for blunt display pieces or letter openers, never real sharpened blades, especially for a teen.
 link: https://link.amazon/B04DTBdBB
+asin: B0CGDV1D3B
 [[/product]]
 
 ## What we'd skip
