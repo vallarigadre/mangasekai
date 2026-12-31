@@ -24,28 +24,28 @@ These are the hoodies we'd hand to the fan who wants to wear their show to work,
 [[product]]
 name: Bioworld Dragon Ball Z Capsule Corp. Hoodie
 why: A royal blue pullover with the Capsule Corp logo, the company Bulma's family runs in Dragon Ball. To most people it reads like a tech brand hoodie, which is exactly why fans love it. It suits anyone who grew up on Dragon Ball Z or got into Dragon Ball Super later, and it's one of the safest anime clothing gifts for adults.
-link: Bioworld Dragon Ball Z Capsule Corp Hoodie Royal Blue
+link: https://www.amazon.com/dp/B084L716VM?tag=creativedi03c-20
 asin: B084L716VM
 [[/product]]
 
 [[product]]
 name: Bioworld Demon Slayer Corps Tanjiro Earring Hoodie
 why: A black hoodie built around Tanjiro's hanafuda earring instead of his face. The earring is one of the most recognizable small details in Demon Slayer, so fans will catch it right away while everyone else sees a clean graphic. It's a great pick for teens and adults who finished the series and want something quieter than a group shot.
-link: Bioworld Demon Slayer Corps Tanjiro Earring Hooded Sweatshirt
+link: https://www.amazon.com/dp/B0BZPK69S5?tag=creativedi03c-20
 asin: B0BZPK69S5
 [[/product]]
 
 [[product]]
 name: Ripple Junction Naruto Shippuden Anti Village Symbols Full Zip Hoodie
 why: A black zip hoodie printed front and back with the slashed village symbols that rogue ninja wear on their headbands. It's a deep cut that longtime Naruto fans will love, and it's far more wearable than a full orange jumpsuit design. Save this one for the fan who always rooted for Itachi and the Akatsuki.
-link: Ripple Junction Naruto Shippuden Anti Village Symbols Full Zip Hoodie
+link: https://www.amazon.com/dp/B07K1G1CFW?tag=creativedi03c-20
 asin: B07K1G1CFW
 [[/product]]
 
 [[product]]
 name: Bioworld Jujutsu Kaisen Character Logo and Kousen Icon Hoodie
 why: This one pairs the Jujutsu Kaisen logo with the emblem of Jujutsu High, the Tokyo school where the main cast trains. It's the logo-forward route for a JJK fan who doesn't want Gojo's face on their chest. It suits older teens and adults.
-link: Bioworld Jujutsu Kaisen Character Logo and Kousen Icon Hoodie
+link: https://www.amazon.com/dp/B09C17BB2X?tag=creativedi03c-20
 asin: B09C17BB2X
 [[/product]]
 
@@ -56,14 +56,14 @@ A full zip changes how a hoodie reads. Worn open over a plain tee, it looks like
 [[product]]
 name: Ripple Junction Attack on Titan Survey Corps Full Zip Hoodie
 why: A military green zip hoodie with the Wings of Freedom emblem of the Survey Corps. The color and the patch style make it look like a field jacket, which is perfect for a show about soldiers. We'd give this to the Attack on Titan fan who still argues about the ending.
-link: Ripple Junction Attack on Titan Survey Corps Full Zip Hoodie Green
+link: https://www.amazon.com/dp/B085SX3H27?tag=creativedi03c-20
 asin: B085SX3H27
 [[/product]]
 
 [[product]]
 name: Ripple Junction One Piece Luffy Straw Hat Fleece Zip Hoodie
 why: A black fleece zip hoodie themed around Luffy's straw hat, the single most recognizable object in One Piece. It's an easy win for both longtime anime watchers and newer fans who came in through the Netflix live-action series. Fleece makes it a real cold-weather layer, not a thin novelty piece.
-link: Ripple Junction One Piece Luffy Straw Hat Fleece Zip Hoodie
+link: https://www.amazon.com/dp/B085JTS9MY?tag=creativedi03c-20
 asin: B085JTS9MY
 [[/product]]
 
@@ -76,14 +76,14 @@ Not every fan wants the tough streetwear look. These lean pastel, playful and co
 [[product]]
 name: Bioworld Spy x Family Forger Family and Logo Hoodie, Pink
 why: A soft pink hoodie with the Forger family and the Spy x Family logo. The show is light and funny, and so is the design, which makes it a good pick for younger teens or anyone who loves Anya. It's the most "cute" item on this list, so match it to the person, not the occasion.
-link: Bioworld Spy x Family Forger Family Logo Hoodie Pink
+link: https://www.amazon.com/dp/B0BVFZH61Y?tag=creativedi03c-20
 asin: B0BVFZH61Y
 [[/product]]
 
 [[product]]
 name: Bioworld Jujutsu Kaisen Season 3 Kogane Shikigami Women's Hoodie
 why: A black women's fit hoodie featuring Kogane, the little golden shikigami that pops up in the Culling Game arc. It's a smart pick for the JJK fan who is up to date and enjoys the funny side characters as much as the fights.
-link: Bioworld Jujutsu Kaisen Season 3 Kogane Shikigami Women's Hoodie
+link: https://www.amazon.com/dp/B0HDRQ3H1J?tag=creativedi03c-20
 asin: B0HDRQ3H1J
 [[/product]]
 
@@ -94,28 +94,28 @@ If a hoodie feels like too much, start with an accessory.
 [[product]]
 name: Great Eastern Entertainment Dragon Ball Z Capsule Corp Cap
 why: Great Eastern is a licensed anime merch maker, and this cap puts the Capsule Corp logo front and center. It pairs perfectly with the Capsule Corp hoodie above, or works alone for the fan who doesn't wear graphic tops. Caps don't need a size guess, which makes this an easy gift.
-link: Great Eastern Entertainment Dragon Ball Z Capsule Corp Cap
+link: https://www.amazon.com/dp/B004FHYKXM?tag=creativedi03c-20
 asin: B004FHYKXM
 [[/product]]
 
 [[product]]
 name: Bioworld Naruto Konoha Embroidered Symbol Snapback
 why: A grey snapback with the Hidden Leaf symbol embroidered on the front and a print under the bill. Embroidery holds up far better than a printed patch, and the leaf symbol is clean enough for everyday wear.
-link: Bioworld Naruto Konoha Embroidered Symbol Under Bill Print Snapback Grey
+link: https://www.amazon.com/dp/B09QPLDQW7?tag=creativedi03c-20
 asin: B09QPLDQW7
 [[/product]]
 
 [[product]]
 name: Bioworld Demon Slayer Adult Crew Socks 5-Pack
 why: Five pairs of licensed Demon Slayer crew socks in one pack. Socks are the most low-key way to wear a fandom, since they only show when you want them to. This is the add-on we'd tuck in with a hoodie, or the stocking-sized gift for a fan you don't know well.
-link: Bioworld Demon Slayer Adult Crew Socks 5-Pack
+link: https://www.amazon.com/dp/B0CKHQK162?tag=creativedi03c-20
 asin: B0CKHQK162
 [[/product]]
 
 [[product]]
 name: Loungefly Aniplex Demon Slayer AOP Sling Bag
 why: A Loungefly sling bag with an all-over Demon Slayer print, made under license from Aniplex. A sling bag is the streetwear way to carry a phone, wallet and earbuds, and Loungefly's quality is why collectors trust the brand. Save this for the fan who already owns the hoodie and wants something new to wear with it.
-link: Loungefly Aniplex Demon Slayer AOP Sling Bag
+link: https://www.amazon.com/dp/B0DNRPQ9MX?tag=creativedi03c-20
 asin: B0DNRPQ9MX
 [[/product]]
 
