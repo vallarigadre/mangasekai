@@ -24,27 +24,27 @@ ASUS made a full TUF Gaming x Demon Slayer line, and it's one of the few anime c
 [[product]]
 name: ASUS TUF Gaming x Demon Slayer L.E. Tanjiro Kamado Gaming Mouse
 why: A wired ergonomic mouse with a 7,000 dpi optical sensor, seven programmable buttons and Aura Sync RGB, dressed in Tanjiro's style. Save it for the fan whose favorite character is still Tanjiro after every new season.
-link: https://www.amazon.com/dp/B0B84G16R7?tag=creativedi03c-20
+link: https://link.amazon/B0d3Yr34R
 asin: B0B84G16R7
 [[/product]]
 
 [[product]]
 name: ASUS TUF Gaming x Demon Slayer L.E. Nezuko Kamado Gaming Headset
 why: The headset half of the same line, styled after Nezuko. It pairs naturally with the Tanjiro mouse, which is the whole point: brother and sister on one desk. We'd hand this to the fan who games with friends on voice chat and wants their gear to match on camera.
-link: ASUS TUF Gaming Demon Slayer Nezuko headset
+link: https://link.amazon/B079GS1uz
 [[/product]]
 
 [[product]]
 name: ASUS TUF Gaming x Demon Slayer L.E. Hashibira Inosuke Mouse Pad
 why: The loudest piece of the set, built around Inosuke and his boar mask. It's the easy way to add the Demon Slayer look to a desk that already has a good mouse and keyboard. A smart gift if you're not sure what gear they own.
-link: ASUS TUF Gaming Demon Slayer Inosuke mouse pad
+link: https://link.amazon/B04taOrUM
 asin: B0B8G3L3YN
 [[/product]]
 
 [[product]]
 name: CyberPowerPC Demon Slayer Artisan Keycap Set
 why: Four sculpted keycaps of Tanjiro, Nezuko, Zenitsu and Inosuke, made in collaboration with Aniplex. Swap them onto the Escape key or the arrows of any standard mechanical keyboard and the whole board joins the theme. Check that their keyboard uses standard keycap stems before you buy, since the keyboard is not included.
-link: CyberPowerPC Demon Slayer artisan keycap set
+link: https://link.amazon/B04540UQd
 [[/product]]
 
 ## The Pokémon desk for every age
@@ -54,28 +54,28 @@ Razer's Pokémon Edition gear was Asia-only at first, then launched in the US, L
 [[product]]
 name: Razer BlackWidow V4 X Pokémon Edition
 why: A full-size wired mechanical keyboard with clicky switches, RGB lighting and artwork featuring Bulbasaur, Charmander and Squirtle. Note the clicky switches are loud, which matters in a shared bedroom or dorm.
-link: https://www.amazon.com/dp/B0FCVB8QNR?tag=creativedi03c-20
+link: https://link.amazon/B0eNVwyey
 asin: B0FCVB8QNR
 [[/product]]
 
 [[product]]
 name: Razer Cobra Pokémon Edition
 why: A wired, symmetrical mouse that weighs about 58 grams, so it suits small hands and fast games. Its shape works for both lefties and righties, which makes it an easy gift when you don't know how someone holds a mouse.
-link: https://www.amazon.com/dp/B0FCVF8CCV?tag=creativedi03c-20
+link: https://link.amazon/B0bIXVTC6
 asin: B0FCVF8CCV
 [[/product]]
 
 [[product]]
 name: Razer Kraken V4 X Pokémon Edition
 why: A wired RGB headset that swaps Razer's usual green for Pikachu yellow, with 7.1 surround support. It finishes the set for the fan who plays online.
-link: https://www.amazon.com/dp/B0FCVFBWVX?tag=creativedi03c-20
+link: https://link.amazon/B07XFkWCS
 asin: B0FCVFBWVX
 [[/product]]
 
 [[product]]
 name: PowerA Enhanced Wireless Controller, Pokémon: Pikachu Vortex
 why: An officially licensed Switch controller with a rechargeable battery rated for up to 30 hours, motion controls and two mappable back buttons. It turns a study desk into a Switch corner after homework. PowerA also makes a Pikachu vs. Gengar version listed as compatible with Switch 2, so check which console they have.
-link: https://www.amazon.com/dp/B0B4KJCYJ2?tag=creativedi03c-20
+link: https://link.amazon/B00smqKkm
 asin: B0B4KJCYJ2
 [[/product]]
 
@@ -88,14 +88,14 @@ Not everyone wants to replace a keyboard they already like. For these fans, the 
 [[product]]
 name: Paladone One Piece Straw Hat Light
 why: A posable desk lamp shaped like Luffy's straw hat, about 10.9 inches tall and powered by USB. It gives real reading light, not just decor. We'd hand this to the friend who watches every new episode and owns a pile of volumes.
-link: https://www.amazon.com/dp/B0DYK7N5LN?tag=creativedi03c-20
+link: https://link.amazon/B0gmhN5Up
 asin: B0DYK7N5LN
 [[/product]]
 
 [[product]]
 name: Paladone Naruto Shippuden Logo Light
 why: A light box about 11.8 inches wide with the Naruto Shippuden logo, running on USB or three AAA batteries, with steady and pulsing modes. It can stand on a shelf or mount on the wall above a monitor. Stock comes and goes, so grab it when you see it.
-link: https://www.amazon.com/dp/B0C7LXHRT7?tag=creativedi03c-20
+link: https://link.amazon/B0iONkRZ4
 asin: B0C7LXHRT7
 [[/product]]
 
@@ -108,13 +108,13 @@ Study desks need fewer glowing things and more space. A good desk mat does most 
 [[product]]
 name: MSI Agility GD20 Frieren Edition
 why: A 320 by 220 mm mouse pad with a smooth fabric surface, stitched edges and a natural rubber base, made with Frieren: Beyond Journey's End. The quiet fantasy art suits the show's slow, thoughtful mood, which is exactly what you want while studying. Save it for the fan who prefers Frieren's calm over big shonen fights.
-link: MSI Agility GD20 Frieren Edition mouse pad
+link: https://link.amazon/B0hV1rEsv
 [[/product]]
 
 [[product]]
 name: ABYstyle Jujutsu Kaisen Group XXL Mousepad
 why: A full desk mat, roughly 35.5 by 15.75 inches, with the Jujutsu Kaisen cast. It covers the keyboard and mouse area, so one item themes the whole desk. A strong pick for older teens and college students who want their study corner to feel like Jujutsu High.
-link: https://www.amazon.com/dp/B0H3C3PCB9?tag=creativedi03c-20
+link: https://link.amazon/B0dJIUhX5
 asin: B0H3C3PCB9
 [[/product]]
 
@@ -134,14 +134,14 @@ The licensed pieces are the stars. Two plain add-ons keep the desk looking like 
 [[product]]
 name: Under-desk cable management tray
 why: Screws or clamps under the desk and hides the power strip and cables. Collab gear looks twice as good when the wires disappear, and it takes ten minutes to install.
-link: https://www.amazon.com/dp/B091PQ6WJW?tag=creativedi03c-20
+link: https://link.amazon/B0h7LSCJt
 asin: B091PQ6WJW
 [[/product]]
 
 [[product]]
 name: Headset stand with USB hub
 why: Gives a licensed headset a place to sit on display instead of hanging off the monitor. A model with built-in USB ports also frees up a spot for the controller cable.
-link: https://www.amazon.com/dp/B07DR59JLP?tag=creativedi03c-20
+link: https://link.amazon/B0gz1FeU0
 asin: B07DR59JLP
 [[/product]]
 
